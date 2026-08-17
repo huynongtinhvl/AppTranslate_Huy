@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Sorapix: AI Photo Editor</string>
+    <string name="fcm_notification_channel" translatable="false">FCMChannelId</string>
+    <string name="fcm_notification_name" translatable="false">FCMChannelName</string>
+    <string name="exit_notification_channel_id" translatable="false">exit_channel</string>
+    <string name="exit_notification_channel_name" translatable="false">Exit Notification</string>
+    <string name="title_ad_layout_native" translatable="false">Ad</string>
+
+    <!-- FB token -->
+
+    <!--  Language  -->
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_french" translatable="false">Français</string>
+    <string name="language_marathi" translatable="false">मराठी (India)</string>
+    <string name="language_spanish" translatable="false">Español</string>
+    <string name="language_chinese" translatable="false">Chinese</string>
+    <string name="language_portuguese_pt" translatable="false">Português (Portugal)</string>
+    <string name="language_russian" translatable="false">Русский</string>
+    <string name="language_indonesian" translatable="false">Indonesian</string>
+    <string name="language_filipino" translatable="false">Philippines</string>
+    <string name="language_bengali" translatable="false">বাংলা</string>
+    <string name="language_portuguese_br" translatable="false">Português (Brazil)</string>
+    <string name="language_afrikaans" translatable="false">Afrikaans</string>
+    <string name="language_german" translatable="false">Deutsch</string>
+    <string name="language_english_ca" translatable="false">Canada</string>
+    <string name="language_english_gb" translatable="false">English</string>
+    <string name="language_korean" translatable="false">Korean</string>
+    <string name="language_dutch" translatable="false">Dutch</string>
+    <string name="language_title">भाषा चुनें</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_splash_loading">लोड हो रहा है...</string>
+    <string name="home_empty_state_message">सामग्री लोड करने में समस्या हुई। कृपया पुनः प्रयास करें।</string>
+    <string name="home_empty_state_button">पुनः प्रयास करें</string>
+    <string name="prepare_loading_title">आपका अनुभव तैयार किया जा रहा है…</string>
+    <string name="onboarding_next">अगला</string>
+    <string name="onboarding_get_started">शुरू करें</string>
+
+
+    <!-- Create Image -->
+    <string name="create_image_title_text_to_image">टेक्स्ट से इमेज</string>
+    <string name="create_image_title_image_to_video">इमेज से वीडियो</string>
+    <string name="create_image_title_image_to_image">इमेज से इमेज</string>
+    <string name="create_image_prompt_label">प्रॉम्प्ट</string>
+    <string name="create_image_prompt_placeholder">आपके मन में क्या है?</string>
+    <string name="create_image_prompt_counter">%1$d/%2$d</string>
+    <string name="create_image_style_section_title">इमेज स्टाइल</string>
+    <string name="create_image_upload_label">इमेज अपलोड करें</string>
+    <string name="create_image_upload_placeholder">अपलोड करने के लिए टैप करें</string>
+    <string name="create_image_generate_button">जेनरेट करें</string>
+    <string name="create_image_error_empty_prompt">कृपया एक प्रॉम्प्ट दर्ज करें</string>
+
+    <!-- Ad Modal -->
+    <string name="ad_modal_title">अपनी रचना अनलॉक करें</string>
+    <string name="ad_modal_title_image">अपनी रचना अनलॉक करें</string>
+    <string name="ad_modal_title_video">अपनी रचना अनलॉक करें</string>
+    <string name="ad_modal_description">अपने अद्भुत विचार को उजागर करने के लिए तैयार हो जाइए! शुरू करने के लिए ये विज्ञापन देखें, या असीमित, विज्ञापन-मुक्त रचनात्मकता के लिए Premium में अपग्रेड करने पर विचार करें।</string>
+    <string name="ad_modal_unlock_now">अभी अनलॉक करें</string>
+    <string name="ad_modal_watch_ads">विज्ञापन देखें (%1$d/%2$d)</string>
+    <string name="ad_modal_remove_ads">Premium के साथ अनलॉक करें</string>
+    <string name="ad_modal_pro_badge">PRO</string>
+
+    <string name="daily_limit_description">असीमित इमेज और वीडियो बनाने के लिए Premium में अपग्रेड करें, या अधिक मुफ्त क्रेडिट के लिए कल वापस आएं।</string>
+    <string name="daily_limit_title">आप अपनी दैनिक मुफ्त सीमा तक पहुंच गए हैं।</string>
+
+    <!-- Accessibility -->
+    <string name="content_description_back">वापस</string>
+    <string name="content_description_selected">चयनित</string>
+    <string name="content_description_upload">अपलोड</string>
+    <string name="content_description_remove_image">इमेज हटाएं</string>
+    <string name="content_description_preview">पूर्वावलोकन</string>
+
+    <!-- Library -->
+    <string name="library_all_photos">सभी फोटो</string>
+    <string name="library_album">एल्बम</string>
+    <string name="library_camera">कैमरा</string>
+    <string name="library_confirm">पुष्टि करें (%1$d)</string>
+    <string name="library_confirm_with_limit">पुष्टि करें (%1$d/%2$d)</string>
+    <string name="library_max_limit_toast">अधिकतम %1$d इमेज की अनुमति है</string>
+    <string name="library_select_required_toast">कृपया %1$d इमेज चुनें</string>
+    <string name="library_back">वापस</string>
+    <string name="library_select_folder">फोल्डर चुनें</string>
+    <string name="library_selected">चयनित</string>
+    <string name="library_close">बंद करें</string>
+    <string name="library_camera_permission_required">फोटो लेने के लिए कैमरा अनुमति आवश्यक है</string>
+    <string name="library_empty_pic_message">इस लाइब्रेरी में कोई इमेज नहीं है!</string>
+
+
+    <!--  Generation  -->
+    <string name="generation_title_masking_layout">मास्किंग &amp; लेआउट…</string>
+    <string name="generation_subtitle_masking_layout">आपके लिए विषयों का पृथक्करण और दृश्य सेटअप प्रबंधित किया जा रहा है</string>
+    <string name="generation_title_background_cleanup">बैकग्राउंड क्लीनअप…</string>
+    <string name="generation_subtitle_background_cleanup">पृष्ठभूमि हटाई जा रही है और किनारों को चिकना किया जा रहा है, बस एक पल, सब कुछ एक साथ आ रहा है!</string>
+    <string name="generation_title_denoise_texture">डीनॉइज़ &amp; टेक्सचर पास</string>
+    <string name="generation_subtitle_denoise_texture">शोर को कम करते हुए सूक्ष्म विवरण जोड़ रहे हैं, सटीकता के साथ परिष्कृत किया जा रहा है</string>
+    <string name="generation_title_lighting_color">लाइटिंग &amp; कलर पास…</string>
+    <string name="generation_subtitle_lighting_color">प्रकाश को समायोजित करना और टोन को फ़ाइन-ट्यून करना आपके परिणाम के लिए एक परिष्कृत रूप बना सकता है</string>
+    <string name="generation_title_final_polish">अंतिम पॉलिश…</string>
+    <string name="generation_subtitle_final_polish">अंतिम स्पर्श को अंतिम रूप दिया जा रहा है, आपकी समीक्षा के लिए लगभग तैयार है</string>
+
+    <!--  Loading  -->
+    <string name="loading_prompt_title">अंतिम पॉलिश…</string>
+    <string name="loading_prompt_description">अंतिम विवरण ट्यून कर रहे हैं — आपके देखने के लिए लगभग तैयार।</string>
+    <string name="loading_speedup">50%% तेज़ी से तेज़ करें?</string>
+    <string name="loading_thumbnail_title">आपका थंबनेल जेनरेट हो रहा है</string>
+    <string name="loading_thumbnail_description">आपके गाने के मूड से मेल खाने वाले विजुअल्स तैयार कर रहे हैं</string>
+    <string name="loading_song_title">आपका गाना आकार ले रहा है</string>
+    <string name="loading_song_description">अभी शुरू करें और अपनी धुन को जीवंत करें।</string>
+
+    <!-- Home Screen -->
+    <string name="home_settings">सेटिंग्स</string>
+    <string name="home_tab_home">होम</string>
+    <string name="home_tab_create_image">इमेज स्टूडियो</string>
+    <string name="home_tab_create_video">वीडियो स्टूडियो</string>
+
+    <!-- Category Section -->
+    <string name="category_more">अधिक</string>
+    <string name="badge_hot">HOT</string>
+    <string name="badge_trending">Trending</string>
+
+    <!-- Feature Cards -->
+    <string name="feature_text_to_image">टेक्स्ट से इमेज\nजेनरेट करें</string>
+    <string name="feature_image_to_image">इमेज से इमेज\nजेनरेट करें</string>
+    <string name="feature_image_to_video">इमेज से वीडियो जेनरेट करें</string>
+
+    <!-- Category Detail Screen -->
+    <string name="detail_back">वापस</string>
+    <string name="detail_error_load_items">आइटम लोड करने में विफल</string>
+
+
+
+    <!--  Setting  -->
+    <string name="setting_card_pro">आप Pro प्लान उपयोग कर रहे हैं</string>
+    <string name="pro_plan">Pro प्लान</string>
+    <string name="setting_card_free">अपने भीतर के कलाकार को अनलॉक करें</string>
+    <string name="go_pro">Pro लें</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+    <string name="languages">भाषाएं</string>
+    <string name="term_of_service">सेवा की शर्तें</string>
+    <string name="cancel_subscription">सदस्यता रद्द करें</string>
+
+    <!--  BottomSheet  -->
+    <string name="bottomsheet_network_error_title">इंटरनेट कनेक्शन नहीं है</string>
+    <string name="bottomsheet_network_error_content">पुनः प्रयास करें या अधिक प्रीमियम विकल्प देखने के लिए होम पर वापस जाएं।</string>
+    <string name="bottomsheet_generate_fail_title">एक त्रुटि हुई</string>
+    <string name="bottomsheet_generate_fail_content">इस बार हम आपकी इमेज नहीं बना सके, लेकिन चिंता न करें—यह आमतौर पर जल्दी ठीक हो जाता है। थोड़ी देर बाद पुनः प्रयास करें!</string>
+    <string name="bottomsheet_request_download_title">डाउनलोड अनुमति दें</string>
+    <string name="bottomsheet_request_download_content">आपकी इमेज और वीडियो को एक्सपोर्ट, सेव और स्टोर करने के लिए डाउनलोड अनुमति आवश्यक है।</string>
+    <string name="bottomsheet_result_error_title">आपका परिणाम सुरक्षित है!</string>
+    <string name="bottomsheet_result_error_content">आपका मीडिया तैयार है, लेकिन कनेक्टिविटी समस्या है। इसे देखने के लिए फिर से कनेक्ट करें।</string>
+
+    <!--  Action  -->
+    <string name="try_again">फिर से प्रयास करें</string>
+    <string name="go_back">वापस जाएं</string>
+    <string name="try_another_one">एक और प्रयास करें</string>
+    <string name="download">डाउनलोड करें</string>
+    <string name="retry">पुनः प्रयास करें</string>
+
+    <!--  Result  -->
+    <string name="result_title">परिणाम</string>
+    <string name="result_report">रिपोर्ट</string>
+    <!--  Permission  -->
+    <string name="permission_gallery_title">अनुमति आवश्यक</string>
+    <string name="permission_gallery_settings_message">इस सुविधा का उपयोग करने के लिए कृपया सेटिंग्स में फोटो एक्सेस सक्षम करें।</string>
+    <string name="permission_open_settings">सेटिंग्स खोलें</string>
+    <string name="permission_cancel">रद्द करें</string>
+    <string name="permission_need_photos_title">फ़ोटो एक्सेस की अनुमति दें</string>
+    <string name="permission_need_photos_description">जारी रखने के लिए कृपया अपनी फ़ोटो तक पहुंच की अनुमति दें।</string>
+    <string name="permission_allow_accept">एक्सेस की अनुमति दें</string>
+    <string name="permission_reject">अस्वीकार करें</string>
+
+    <string name="fake_loading_text">आपकी फोटो प्रोसेस हो रही है...</string>
+
+    <!--  Toast  -->
+    <string name="toast_download_success">आपके डिवाइस में सहेजा गया</string>
+    <string name="toast_download_fail">डाउनलोड विफल। कृपया फिर से प्रयास करें</string>
+    <string name="load_ads_failure">एक त्रुटि है। कृपया फिर से प्रयास करें</string>
+    <string name="back_to_style">स्टाइल पर वापस जाएं</string>
+    <string name="pro">Pro</string>
+    <string name="top_title_home">ऐप का नाम</string>
+    <string name="top_title_image">इमेज स्टूडियो</string>
+    <string name="top_title_video">वीडियो स्टूडियो</string>
+    <string name="back_to_home">एक और प्रयास करें</string>
+    <string name="txt_back_to_home">होम पर वापस जाएं</string>
+    <string name="setting">सेटिंग</string>
+    <string name="get_pro_now">Pro प्लान</string>
+    <string name="you_a_pro">आप Pro प्लान उपयोग कर रहे हैं</string>
+    <string name="get_pro_now_content">एक्सक्लूसिव Premium सुविधाओं के लिए Pro में अपग्रेड करें</string>
+    <string name="you_a_pro_content">अब आपके पास सभी premium सुविधाओं तक पहुंच है।</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="subscription">सदस्यता</string>
+    <string name="try_now">अभी प्रयास करें</string>
+
+    <string name="i2i_tittle">छवि से छवि</string>
+    <string name="i2i_sub_tittle">किसी भी फोटो को बिल्कुल नए स्टाइल में बदलें।</string>
+    <string name="t2i_tittle">टेक्स्ट से छवि</string>
+    <string name="t2i_sub_tittle">अपने शब्दों को सेकंडों में शानदार दृश्यों में बदलें।</string>
+    <string name="i2v_tittle">छवि से वीडियो</string>
+    <string name="i2v_sub_tittle">अपने चित्रों को सहज गति के साथ जीवंत करें।</string>
+
+    <!-- Rating -->
+    <string name="str_rate_rate_app_title">क्या आपको ऐप पसंद है?</string>
+    <string name="str_rate_rate_description">आपके अनुभव को बेहतर बनाने के लिए कृपया हमें रेट करें। धन्यवाद।</string>
+    <string name="str_rate_content_rate_1_star">हम आपके फीडबैक की कद्र करेंगे</string>
+    <string name="str_rate_content_rate_2_star">हम आपके अनुभव को बेहतर बनाएंगे</string>
+    <string name="str_rate_content_rate_3_star">हम इसे और भी बेहतर बनाने के लिए प्रतिबद्ध हैं।</string>
+    <string name="str_rate_content_rate_4_star">हमें खुशी है कि आपको हमारा ऐप इस्तेमाल करना पसंद है</string>
+    <string name="str_rate_content_rate_5_star">हमें यह जानकर बहुत खुशी हुई कि आप हमारे ऐप को पसंद करते हैं।</string>
+    <string name="rating_the_best_we_can_get">यह सबसे अच्छा है जो हमें मिल सकता है :)</string>
+    <string name="str_rate_rate_us">रेट करें</string>
+    <string name="str_rate_rate_on_google_play">रेट करें</string>
+    <string name="str_rate_content_tag_rating">क्रैश और बग, अनुभव, गुणवत्ता, इंटरफेस</string>
+    <string name="str_rate_crashes_bugs">क्रैश और बग</string>
+    <string name="str_rate_others">अन्य</string>
+    <string name="str_rate_suggestion">सुझाव</string>
+    <string name="str_rate_oh_no">ओह, नहीं!</string>
+    <string name="str_rate_thank_you">धन्यवाद!</string>
+    <string name="str_rate_love_you_so_much">आपके प्यार के लिए बहुत-बहुत धन्यवाद!</string>
+    <string name="str_rate_rating_description_default">आपके अनुभव को बेहतर बनाने के लिए कृपया हमें रेट करें। धन्यवाद।</string>
+    <string name="str_rate_rating_description_high">हमें यह जानकर बहुत खुशी हुई कि आप हमारे ऐप को पसंद करते हैं।</string>
+    <string name="str_rate_rating_description_low">हम आपके फीडबैक की कद्र करेंगे</string>
+    <string name="str_rate_feedback_title">हमें अपना फीडबैक भेजें!</string>
+    <string name="str_rate_feedback_description">कोई बग मिला? कोई सुझाव है? नीचे दिया गया फॉर्म भरें और हम उस पर नज़र डालेंगे!</string>
+    <string name="str_rate_feedback_content_hint">अपना फीडबैक यहाँ लिखें! (कम से कम %1$d अक्षर)</string>
+    <string name="str_rate_feedback_content_require">आपके फीडबैक में कम से कम %1$d अक्षर होने चाहिए</string>
+    <string name="str_rate_upload_photos">फ़ोटो अपलोड करें</string>
+    <string name="str_rate_submit">रेट करें</string>
+    <string name="ratinglow_title">हमें अपना फीडबैक भेजें!</string>
+    <string name="ratinglow_description">कोई बग मिला? कोई सुझाव है? नीचे दिया गया फॉर्म भरें और हम उस पर नज़र डालेंगे!</string>
+    <string name="ratinglow_placeholder">अपना फीडबैक यहाँ लिखें! (कम से कम 6 अक्षर)</string>
+    <string name="ratinglow_rate_bt">रेट करें</string>
+    <string name="ratinglow_upload_bt">फ़ोटो अपलोड करें</string>
+
+
+    <string name="reason_chip_1">क्रैश और बग</string>
+    <string name="reason_chip_2">अनुभव</string>
+    <string name="reason_chip_3">गुणवत्ता</string>
+    <string name="reason_chip_4">इंटरफेस</string>
+
+    <!--  Report  -->
+    <string name="report_content_title">छवि/वीडियो की रिपोर्ट करें</string>
+    <string name="report_reason_inaccurate_result">गलत परिणाम</string>
+    <string name="report_reason_wrong_style">गलत स्टाइल</string>
+    <string name="report_reason_low_quality">कम गुणवत्ता</string>
+    <string name="report_reason_offensive_content">आपत्तिजनक या अनुचित सामग्री</string>
+    <string name="report_reason_copyright_issue">कॉपीराइट या समानता संबंधी समस्या</string>
+    <string name="report_reason_other">अन्य</string>
+    <string name="report_content_placeholder">अपना फ़ीडबैक यहाँ दर्ज करें! (कम से कम 6 अक्षर)</string>
+    <string name="send_report">रिपोर्ट भेजें</string>
+    <string name="toast_report_sent_success">रिपोर्ट सफलतापूर्वक भेजी गई</string>
+    <string name="toast_report_send_failed">रिपोर्ट भेजी नहीं जा सकी। कृपया फिर से प्रयास करें</string>
+
+    <!-- Uninstall and Reason Screens translated automatically -->
+    <string name="uninstall_title">हमें आपको जाते हुए देखकर खेद है</string>
+    <string name="uninstall_description">क्या आप बता सकते हैं कि क्या गलत हुआ ताकि हम सुधार कर सकें?</string>
+    <string name="uninstall_description_reload_bt">ऐप ने काम नहीं किया</string>
+    <string name="uninstall_description_access_bt">एक्सेस नहीं कर सकते</string>
+    <string name="uninstall_description_try_againt_bt">फोटो जनरेट नहीं कर सकते</string>
+    <string name="uninstall_title_reload_bt">पुनः लोड करें</string>
+    <string name="uninstall_title_access_bt">एक्सेस</string>
+    <string name="uninstall_title_try_again_bt">पुनः प्रयास करें</string>
+    <string name="uninstall_title_don_uninstall_bt">अभी अनइंस्टॉल न करें</string>
+    <string name="uninstall_title_uninstall_bt">फिर भी अनइंस्टॉल करना चाहते हैं</string>
+    <string name="uninstall_bt">अनइंस्टॉल करें</string>
+    <string name="reason_screen_title">आप अनइंस्टॉल क्यों कर रहे हैं?</string>
+    <string name="reason_music_results_not_good">फोटो के परिणाम अच्छे नहीं थे</string>
+    <string name="reason_generation_not_as_expected">ऐप ने मेरे अनुसार जनरेट नहीं किया</string>
+    <string name="reason_generation_too_slow">बहुत धीमा या बहुत लंबा समय लिया</string>
+    <string name="reason_too_many_ads">बहुत सारे विज्ञापन</string>
+    <string name="reason_hard_to_use">उपयोग करने में कठिन / भ्रमित करने वाला</string>
+    <string name="reason_not_enough_free_features">पर्याप्त मुफ्त सुविधाएँ नहीं</string>
+    <string name="reason_found_better_app">बेहतर ऐप मिला</string>
+    <string name="reason_other">अन्य कारण</string>
+    <string name="thank_u_title">आप एक महान भागीदार हैं</string>
+    <string name="thank_u_description">आपकी प्रतिक्रिया ही हमें ऐप को और भी बेहतर बनाने के लिए प्रेरित करती है</string>
+    <string name="dialog_cancel">रद्द करें</string>
+    <string name="shortcut_uninstall">अनइंस्टॉल करें</string>
+    <string name="shortcut_create_image">एक छवि बनाएँ</string>
+
+    <!-- Question Screens translated automatically -->
+    <string name="question_title">आपकी दृष्टि के अनुकूल कौन सी शैली है?</string>
+    <string name="question_1">ग्लो अप स्टाइल</string>
+    <string name="question_2">हेयरस्टाइल बदलें</string>
+    <string name="question_3">भविष्य का बच्चा</string>
+    <string name="question_4">आउटफिट बदलें</string>
+    <string name="prepare_title">आपके एआई स्टूडियो को वैयक्तिकृत किया जा रहा है…</string>
+    <string name="prepare_sub_title">आपका व्यक्तिगत रचनात्मक वातावरण बनाया जा रहा है।</string>
+    <string name="uninstall_library_access_granted">लाइब्रेरी का एक्सेस पहले ही दिया जा चुका है</string>
+    <!-- Welcome Header -->
+    <string name="welcome_header_create">बनाएं</string>
+    <string name="welcome_header_magic">AI के साथ जादू</string>
+</resources>

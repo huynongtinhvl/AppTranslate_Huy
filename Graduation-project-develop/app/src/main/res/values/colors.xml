@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="tt_white">#FFFFFF</color>
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="whiteBlur">#80FFFFFF</color>
+    <color name="clr_rate_remove">#5A5959</color>
+    <color name="primary">#71F036</color>
+    <color name="color_text">#060318</color>
+    <color name="color_btn_action">#71F036</color>
+    <color name="primary_fade">#332278FB</color>
+    <color name="background">#FFFFFF</color>
+    <color name="background_ads">#F2F2F2</color>
+    <color name="onBackground">#A3AEC7</color>
+    <color name="onSurfaceVariant">#5C6E99</color>
+    <color name="onSurface">#222223</color>
+    <color name="surfaceVariant">#F5F5F5</color>
+    <color name="gradient_start">#2278FB</color>
+    <color name="gradient_end">#6AC9C5</color>
+    <color name="color_gray_light">#F5F5F5</color>
+    <color name="color_gray_translucent">#33B7B7B7</color>
+    <color name="clr_text">#EFF0F3</color>
+    <color name="color_normal_dot">#C7D9FF</color>
+    <color name="ads_fb_text_color">#222222</color>
+    <color name="ads_fb_sub_text_color">#FFFFFF</color>
+    <color name="ad_full_background">#E3E3E3</color>
+    <color name="clr_rate_text">#FDC453</color>
+    <color name="clr_rate_text_primary">#EFF0F3</color>
+    <color name="clr_rate_text_suggestion">#255F0B</color>
+    <color name="clr_rate_background_primary">#0B2400</color>
+    <color name="clr_rate_background_popup">#1C2436</color>
+    <color name="clr_rate_background_suggestion">#FFFFFF</color>
+    <color name="clr_rate_background">#2278FB</color>
+    <color name="clr_rate_primary">#EAEAEA</color>
+    <color name="clr_rate_icon">#A3AEC7</color>
+    <color name="clr_rate_button_text">#FFFFFF</color>
+    <color name="clr_gray">#A3AEC7</color>
+    <color name="rate_feedback_screen_bg">#180C0C</color>
+    <color name="rate_feedback_title">#949494</color>
+    <color name="rate_feedback_body">#949494</color>
+    <!-- SDK 2.0.0 colors -->
+    <color name="des_onb">#131318</color>
+    <color name="text_loading">#888888</color>
+    <color name="dot_color">#71F036</color>
+    <!-- SDK 6.4.0 colors -->
+    <color name="dot_color_sdk">#71F036</color>
+
+    <!-- Translator: System theme colors -->
+    <color name="color_primary">#003366</color>
+    <color name="color_text_primary">#3c3c3c</color>
+    <color name="color_bg_header">#003366</color>
+    <color name="color_text_tittle">#FFFFFF</color>
+    <color name="color_default_box">#F7F2F9</color>
+    <color name="color_shadow_default_box">#33000000</color>
+    <color name="color_bg_unselected">#FFFFFF</color>
+    <color name="color_bg_selected">#003366</color>
+    <color name="color_edit_text">#000000</color>
+    <color name="color_hint_text">#A7A7A7</color>
+    <color name="color_txt_src">#003366</color>
+    <color name="color_txt_target">#FF6600</color>
+    <color name="color_line_primary">#969696</color>
+    <color name="color_rect_overlay">#EDEDED</color>
+    <color name="color_text_overlay">#3c3c3c</color>
+
+</resources>

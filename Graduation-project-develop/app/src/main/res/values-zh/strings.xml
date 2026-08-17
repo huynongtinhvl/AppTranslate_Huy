@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Sorapix: AI Photo Editor</string>
+    <string name="fcm_notification_channel" translatable="false">FCMChannelId</string>
+    <string name="fcm_notification_name" translatable="false">FCMChannelName</string>
+    <string name="exit_notification_channel_id" translatable="false">exit_channel</string>
+    <string name="exit_notification_channel_name" translatable="false">Exit Notification</string>
+    <string name="title_ad_layout_native" translatable="false">Ad</string>
+
+    <!-- FB token -->
+
+    <!--  Language  -->
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_french" translatable="false">Français</string>
+    <string name="language_marathi" translatable="false">मराठी (India)</string>
+    <string name="language_spanish" translatable="false">Español</string>
+    <string name="language_chinese" translatable="false">Chinese</string>
+    <string name="language_portuguese_pt" translatable="false">Português (Portugal)</string>
+    <string name="language_russian" translatable="false">Русский</string>
+    <string name="language_indonesian" translatable="false">Indonesian</string>
+    <string name="language_filipino" translatable="false">Philippines</string>
+    <string name="language_bengali" translatable="false">বাংলা</string>
+    <string name="language_portuguese_br" translatable="false">Português (Brazil)</string>
+    <string name="language_afrikaans" translatable="false">Afrikaans</string>
+    <string name="language_german" translatable="false">Deutsch</string>
+    <string name="language_english_ca" translatable="false">Canada</string>
+    <string name="language_english_gb" translatable="false">English</string>
+    <string name="language_korean" translatable="false">Korean</string>
+    <string name="language_dutch" translatable="false">Dutch</string>
+    <string name="language_title">选择语言</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_splash_loading">加载中...</string>
+    <string name="home_empty_state_message">加载内容时出现问题，请再试一次。</string>
+    <string name="home_empty_state_button">重试</string>
+    <string name="prepare_loading_title">正在准备您的体验…</string>
+    <string name="onboarding_next">下一步</string>
+    <string name="onboarding_get_started">开始使用</string>
+
+
+    <!-- Create Image -->
+    <string name="create_image_title_text_to_image">文字转图片</string>
+    <string name="create_image_title_image_to_video">图片转视频</string>
+    <string name="create_image_title_image_to_image">图片转图片</string>
+    <string name="create_image_prompt_label">提示词</string>
+    <string name="create_image_prompt_placeholder">您想要什么？</string>
+    <string name="create_image_prompt_counter">%1$d/%2$d</string>
+    <string name="create_image_style_section_title">图片风格</string>
+    <string name="create_image_upload_label">上传图片</string>
+    <string name="create_image_upload_placeholder">点击上传</string>
+    <string name="create_image_generate_button">生成</string>
+    <string name="create_image_error_empty_prompt">请输入提示词</string>
+
+    <!-- Ad Modal -->
+    <string name="ad_modal_title">解锁您的创作</string>
+    <string name="ad_modal_title_image">解锁您的创作</string>
+    <string name="ad_modal_title_video">解锁您的创作</string>
+    <string name="ad_modal_description">准备好释放您的精彩创意！观看这些广告开始创作，或考虑升级至 Premium 享受无限制、无广告的创意体验。</string>
+    <string name="ad_modal_unlock_now">立即解锁</string>
+    <string name="ad_modal_watch_ads">观看广告 (%1$d/%2$d)</string>
+    <string name="ad_modal_remove_ads">使用 Premium 解锁</string>
+    <string name="ad_modal_pro_badge">PRO</string>
+
+    <string name="daily_limit_description">升级至 Premium 享受无限图片和视频创作，或明天再来获取更多免费额度。</string>
+    <string name="daily_limit_title">您已达到今日免费限额。</string>
+
+    <!-- Accessibility -->
+    <string name="content_description_back">返回</string>
+    <string name="content_description_selected">已选择</string>
+    <string name="content_description_upload">上传</string>
+    <string name="content_description_remove_image">移除图片</string>
+    <string name="content_description_preview">预览</string>
+
+    <!-- Library -->
+    <string name="library_all_photos">所有照片</string>
+    <string name="library_album">相册</string>
+    <string name="library_camera">相机</string>
+    <string name="library_confirm">确认 (%1$d)</string>
+    <string name="library_confirm_with_limit">确认 (%1$d/%2$d)</string>
+    <string name="library_max_limit_toast">最多允许选择 %1$d 张图片</string>
+    <string name="library_select_required_toast">请选择 %1$d 张图片</string>
+    <string name="library_back">返回</string>
+    <string name="library_select_folder">选择文件夹</string>
+    <string name="library_selected">已选择</string>
+    <string name="library_close">关闭</string>
+    <string name="library_camera_permission_required">需要相机权限才能拍照</string>
+    <string name="library_empty_pic_message">该图库中没有任何图片！</string>
+
+
+    <!--  Generation  -->
+    <string name="generation_title_masking_layout">蒙版 &amp; 布局中…</string>
+    <string name="generation_subtitle_masking_layout">正在为您管理主体分离和场景设置</string>
+    <string name="generation_title_background_cleanup">背景清理中…</string>
+    <string name="generation_subtitle_background_cleanup">正在移除背景并平滑边缘，请稍等，一切即将完成！</string>
+    <string name="generation_title_denoise_texture">降噪 &amp; 纹理处理</string>
+    <string name="generation_subtitle_denoise_texture">正在降噪并添加细腻细节，一切都在精确打磨中</string>
+    <string name="generation_title_lighting_color">光照 &amp; 色彩处理中…</string>
+    <string name="generation_subtitle_lighting_color">调整光线和微调色调，为您的成果打造精致的外观</string>
+    <string name="generation_title_final_polish">最终润色中…</string>
+    <string name="generation_subtitle_final_polish">正在完成最后的修饰，即将准备好供您查看</string>
+
+    <!--  Loading  -->
+    <string name="loading_prompt_title">最终润色中…</string>
+    <string name="loading_prompt_description">正在调整最后的细节 — 马上就能看到了。</string>
+    <string name="loading_speedup">加速 50%% 更快？</string>
+    <string name="loading_thumbnail_title">正在生成您的缩略图</string>
+    <string name="loading_thumbnail_description">制作与您歌曲氛围相符的视觉效果</string>
+    <string name="loading_song_title">您的歌曲正在成型</string>
+    <string name="loading_song_description">现在开始，让您的旋律鲜活起来。</string>
+
+    <!-- Home Screen -->
+    <string name="home_settings">设置</string>
+    <string name="home_tab_home">首页</string>
+    <string name="home_tab_create_image">图片工作室</string>
+    <string name="home_tab_create_video">视频工作室</string>
+
+    <!-- Category Section -->
+    <string name="category_more">更多</string>
+    <string name="badge_hot">HOT</string>
+    <string name="badge_trending">Trending</string>
+
+    <!-- Feature Cards -->
+    <string name="feature_text_to_image">文字转图片\n生成</string>
+    <string name="feature_image_to_image">图片转图片\n生成</string>
+    <string name="feature_image_to_video">图片转视频生成</string>
+
+    <!-- Category Detail Screen -->
+    <string name="detail_back">返回</string>
+    <string name="detail_error_load_items">加载项目失败</string>
+
+
+
+    <!--  Setting  -->
+    <string name="setting_card_pro">您正在使用 Pro 计划</string>
+    <string name="pro_plan">Pro 计划</string>
+    <string name="setting_card_free">释放您内心的艺术家</string>
+    <string name="go_pro">升级 Pro</string>
+    <string name="privacy_policy">隐私政策</string>
+    <string name="languages">语言</string>
+    <string name="term_of_service">服务条款</string>
+    <string name="cancel_subscription">取消订阅</string>
+
+    <!--  BottomSheet  -->
+    <string name="bottomsheet_network_error_title">无网络连接</string>
+    <string name="bottomsheet_network_error_content">请重试或返回首页探索更多高级选项。</string>
+    <string name="bottomsheet_generate_fail_title">发生错误</string>
+    <string name="bottomsheet_generate_fail_content">此次无法生成您的图片，但请别担心——通常很快就能解决。请稍后再试！</string>
+    <string name="bottomsheet_request_download_title">允许下载权限</string>
+    <string name="bottomsheet_request_download_content">需要下载权限才能导出、保存和存储您的图片和视频。</string>
+    <string name="bottomsheet_result_error_title">您的结果是安全的！</string>
+    <string name="bottomsheet_result_error_content">您的媒体已准备好，但存在连接问题。请重新连接以查看。</string>
+
+    <!--  Action  -->
+    <string name="try_again">重试</string>
+    <string name="go_back">返回</string>
+    <string name="try_another_one">再试一个</string>
+    <string name="download">下载</string>
+    <string name="retry">重试</string>
+
+    <!--  Result  -->
+    <string name="result_title">结果</string>
+    <string name="result_report">举报</string>
+    <!--  Permission  -->
+    <string name="permission_gallery_title">需要权限</string>
+    <string name="permission_gallery_settings_message">请在设置中启用照片访问权限以使用此功能。</string>
+    <string name="permission_open_settings">打开设置</string>
+    <string name="permission_cancel">取消</string>
+    <string name="permission_need_photos_title">授予照片访问权限</string>
+    <string name="permission_need_photos_description">请授予访问您照片的权限以继续。</string>
+    <string name="permission_allow_accept">允许访问</string>
+    <string name="permission_reject">拒绝</string>
+
+    <string name="fake_loading_text">您的照片正在处理中...</string>
+
+    <!--  Toast  -->
+    <string name="toast_download_success">已保存到您的设备</string>
+    <string name="toast_download_fail">下载失败。请重试</string>
+    <string name="load_ads_failure">出现错误。请重试</string>
+    <string name="back_to_style">返回风格</string>
+    <string name="pro">Pro</string>
+    <string name="top_title_home">应用名称</string>
+    <string name="top_title_image">图片工作室</string>
+    <string name="top_title_video">视频工作室</string>
+    <string name="back_to_home">再试一个</string>
+    <string name="txt_back_to_home">返回首页</string>
+    <string name="setting">设置</string>
+    <string name="get_pro_now">Pro 计划</string>
+    <string name="you_a_pro">您正在使用 Pro 计划</string>
+    <string name="get_pro_now_content">升级 Pro 享受专属高级功能</string>
+    <string name="you_a_pro_content">您现在可以访问所有高级功能。</string>
+    <string name="settings">设置</string>
+    <string name="subscription">订阅</string>
+    <string name="try_now">立即尝试</string>
+
+    <string name="i2i_tittle">图生图</string>
+    <string name="i2i_sub_tittle">将任何照片转换为全新风格。</string>
+    <string name="t2i_tittle">文生图</string>
+    <string name="t2i_sub_tittle">几秒钟内将您的文字转化为令人惊叹的视觉效果。</string>
+    <string name="i2v_tittle">图生视频</string>
+    <string name="i2v_sub_tittle">用流畅的动作让您的图像栩栩如生.</string>
+
+    <!-- Rating -->
+    <string name="str_rate_rate_app_title">你喜欢这个应用吗？</string>
+    <string name="str_rate_rate_description">请为我们评分，以提升你的使用体验。谢谢。</string>
+    <string name="str_rate_content_rate_1_star">我们会珍视你的反馈</string>
+    <string name="str_rate_content_rate_2_star">我们会改进你的使用体验</string>
+    <string name="str_rate_content_rate_3_star">我们致力于把它做得更好。</string>
+    <string name="str_rate_content_rate_4_star">很高兴你喜欢使用我们的应用</string>
+    <string name="str_rate_content_rate_5_star">很高兴得知你非常喜欢我们的应用。</string>
+    <string name="rating_the_best_we_can_get">这是我们能得到的最好评价 :)</string>
+    <string name="str_rate_rate_us">评分</string>
+    <string name="str_rate_rate_on_google_play">评分</string>
+    <string name="str_rate_content_tag_rating">崩溃和错误、体验、质量、界面</string>
+    <string name="str_rate_crashes_bugs">崩溃和错误</string>
+    <string name="str_rate_others">其他</string>
+    <string name="str_rate_suggestion">建议</string>
+    <string name="str_rate_oh_no">哦，不！</string>
+    <string name="str_rate_thank_you">谢谢！</string>
+    <string name="str_rate_love_you_so_much">太喜欢你了！</string>
+    <string name="str_rate_rating_description_default">请为我们评分，以提升你的使用体验。谢谢。</string>
+    <string name="str_rate_rating_description_high">很高兴得知你非常喜欢我们的应用。</string>
+    <string name="str_rate_rating_description_low">我们会珍视你的反馈</string>
+    <string name="str_rate_feedback_title">请向我们发送一些反馈！</string>
+    <string name="str_rate_feedback_description">发现了 bug？有什么建议吗？请填写下面的表单，我们会查看！</string>
+    <string name="str_rate_feedback_content_hint">在这里输入你的反馈！（至少 %1$d 个字符）</string>
+    <string name="str_rate_feedback_content_require">你的反馈至少需要 %1$d 个字符</string>
+    <string name="str_rate_upload_photos">上传照片</string>
+    <string name="str_rate_submit">评分</string>
+    <string name="ratinglow_title">请向我们发送一些反馈！</string>
+    <string name="ratinglow_description">发现了 bug？有什么建议吗？请填写下面的表单，我们会查看！</string>
+    <string name="ratinglow_placeholder">在这里输入你的反馈！（至少 6 个字符）</string>
+    <string name="ratinglow_rate_bt">评分</string>
+    <string name="ratinglow_upload_bt">上传照片</string>
+
+
+    <string name="reason_chip_1">崩溃和错误</string>
+    <string name="reason_chip_2">体验</string>
+    <string name="reason_chip_3">质量</string>
+    <string name="reason_chip_4">界面</string>
+
+    <!--  Report  -->
+    <string name="report_content_title">举报图片/视频</string>
+    <string name="report_reason_inaccurate_result">结果不准确</string>
+    <string name="report_reason_wrong_style">风格错误</string>
+    <string name="report_reason_low_quality">质量低</string>
+    <string name="report_reason_offensive_content">冒犯性或不当内容</string>
+    <string name="report_reason_copyright_issue">版权或肖像相似问题</string>
+    <string name="report_reason_other">其他</string>
+    <string name="report_content_placeholder">在此输入您的反馈！(至少 6 个字符)</string>
+    <string name="send_report">发送举报</string>
+    <string name="toast_report_sent_success">举报发送成功</string>
+    <string name="toast_report_send_failed">举报发送失败。请重试</string>
+
+    <!-- Uninstall and Reason Screens translated automatically -->
+    <string name="uninstall_title">看到您离开我们很难过</string>
+    <string name="uninstall_description">您能分享一下出了什么问题吗？以便我们改进。</string>
+    <string name="uninstall_description_reload_bt">应用程序无法运行</string>
+    <string name="uninstall_description_access_bt">无法连接</string>
+    <string name="uninstall_description_try_againt_bt">无法生成照片</string>
+    <string name="uninstall_title_reload_bt">重新加载</string>
+    <string name="uninstall_title_access_bt">访问</string>
+    <string name="uninstall_title_try_again_bt">再试一次</string>
+    <string name="uninstall_title_don_uninstall_bt">暂不卸载</string>
+    <string name="uninstall_title_uninstall_bt">仍然想卸载</string>
+    <string name="uninstall_bt">卸载</string>
+    <string name="reason_screen_title">为什么要卸载？</string>
+    <string name="reason_music_results_not_good">照片效果不好</string>
+    <string name="reason_generation_not_as_expected">应用程序没有生成我想要的内容</string>
+    <string name="reason_generation_too_slow">速度太慢或生成时间太长</string>
+    <string name="reason_too_many_ads">广告太多</string>
+    <string name="reason_hard_to_use">难于使用 / 令人困惑</string>
+    <string name="reason_not_enough_free_features">免费功能不够多</string>
+    <string name="reason_found_better_app">找到了更好的应用</string>
+    <string name="reason_other">其他原因</string>
+    <string name="thank_u_title">您是一位出色的合作伙伴</string>
+    <string name="thank_u_description">您的反馈是我们使应用变得更好的动力</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="shortcut_uninstall">卸载</string>
+    <string name="shortcut_create_image">创建图像</string>
+
+    <!-- Question Screens translated automatically -->
+    <string name="question_title">哪种风格符合您的愿景？</string>
+    <string name="question_1">焕新风格</string>
+    <string name="question_2">换发型</string>
+    <string name="question_3">未来宝宝</string>
+    <string name="question_4">换装</string>
+    <string name="prepare_title">正在个性化您的 AI 工作室…</string>
+    <string name="prepare_sub_title">正在构建您的个性化创意环境。</string>
+    <string name="uninstall_library_access_granted">已授予媒体库访问权限</string>
+    <!-- Welcome Header -->
+    <string name="welcome_header_create">创作</string>
+    <string name="welcome_header_magic">AI 魔法</string>
+</resources>

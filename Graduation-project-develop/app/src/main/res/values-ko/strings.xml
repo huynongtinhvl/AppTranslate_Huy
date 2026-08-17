@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Sorapix: AI Photo Editor</string>
+    <string name="fcm_notification_channel" translatable="false">FCMChannelId</string>
+    <string name="fcm_notification_name" translatable="false">FCMChannelName</string>
+    <string name="exit_notification_channel_id" translatable="false">exit_channel</string>
+    <string name="exit_notification_channel_name" translatable="false">Exit Notification</string>
+    <string name="title_ad_layout_native" translatable="false">Ad</string>
+
+    <!-- FB token -->
+
+    <!--  Language  -->
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_french" translatable="false">Français</string>
+    <string name="language_marathi" translatable="false">मराठी (India)</string>
+    <string name="language_spanish" translatable="false">Español</string>
+    <string name="language_chinese" translatable="false">Chinese</string>
+    <string name="language_portuguese_pt" translatable="false">Português (Portugal)</string>
+    <string name="language_russian" translatable="false">Русский</string>
+    <string name="language_indonesian" translatable="false">Indonesian</string>
+    <string name="language_filipino" translatable="false">Philippines</string>
+    <string name="language_bengali" translatable="false">বাংলা</string>
+    <string name="language_portuguese_br" translatable="false">Português (Brazil)</string>
+    <string name="language_afrikaans" translatable="false">Afrikaans</string>
+    <string name="language_german" translatable="false">Deutsch</string>
+    <string name="language_english_ca" translatable="false">Canada</string>
+    <string name="language_english_gb" translatable="false">English</string>
+    <string name="language_korean" translatable="false">Korean</string>
+    <string name="language_dutch" translatable="false">Dutch</string>
+    <string name="language_title">언어 선택</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_splash_loading">로딩 중...</string>
+    <string name="home_empty_state_message">콘텐츠를 불러오는 중 문제가 발생했습니다. 다시 시도해 주세요.</string>
+    <string name="home_empty_state_button">다시 시도</string>
+    <string name="prepare_loading_title">경험을 준비하는 중…</string>
+    <string name="onboarding_next">다음</string>
+    <string name="onboarding_get_started">시작하기</string>
+
+
+    <!-- Create Image -->
+    <string name="create_image_title_text_to_image">텍스트를 이미지로</string>
+    <string name="create_image_title_image_to_video">이미지를 비디오로</string>
+    <string name="create_image_title_image_to_image">이미지를 이미지로</string>
+    <string name="create_image_prompt_label">프롬프트</string>
+    <string name="create_image_prompt_placeholder">무엇을 원하시나요?</string>
+    <string name="create_image_prompt_counter">%1$d/%2$d</string>
+    <string name="create_image_style_section_title">이미지 스타일</string>
+    <string name="create_image_upload_label">이미지 업로드</string>
+    <string name="create_image_upload_placeholder">탭하여 업로드</string>
+    <string name="create_image_generate_button">생성</string>
+    <string name="create_image_error_empty_prompt">프롬프트를 입력해주세요</string>
+
+    <!-- Ad Modal -->
+    <string name="ad_modal_title">내 창작물 잠금 해제</string>
+    <string name="ad_modal_title_image">내 창작물 잠금 해제</string>
+    <string name="ad_modal_title_video">내 창작물 잠금 해제</string>
+    <string name="ad_modal_description">놀라운 아이디어를 펼칠 준비를 하세요! 광고를 시청하여 시작하거나, 무제한 광고 없는 창작을 위해 Premium으로 업그레이드하는 것을 고려해보세요.</string>
+    <string name="ad_modal_unlock_now">지금 잠금 해제</string>
+    <string name="ad_modal_watch_ads">광고 시청 (%1$d/%2$d)</string>
+    <string name="ad_modal_remove_ads">Premium으로 잠금 해제</string>
+    <string name="ad_modal_pro_badge">PRO</string>
+
+    <string name="daily_limit_description">무제한 이미지 및 동영상 제작을 위해 Premium으로 업그레이드하거나, 더 많은 무료 크레딧을 위해 내일 다시 방문하세요.</string>
+    <string name="daily_limit_title">오늘의 무료 한도에 도달했습니다.</string>
+
+    <!-- Accessibility -->
+    <string name="content_description_back">뒤로</string>
+    <string name="content_description_selected">선택됨</string>
+    <string name="content_description_upload">업로드</string>
+    <string name="content_description_remove_image">이미지 제거</string>
+    <string name="content_description_preview">미리보기</string>
+
+    <!-- Library -->
+    <string name="library_all_photos">모든 사진</string>
+    <string name="library_album">앨범</string>
+    <string name="library_camera">카메라</string>
+    <string name="library_confirm">확인 (%1$d)</string>
+    <string name="library_confirm_with_limit">확인 (%1$d/%2$d)</string>
+    <string name="library_max_limit_toast">최대 %1$d개의 이미지만 허용됩니다</string>
+    <string name="library_select_required_toast">%1$d개의 이미지를 선택해주세요</string>
+    <string name="library_back">뒤로</string>
+    <string name="library_select_folder">폴더 선택</string>
+    <string name="library_selected">선택됨</string>
+    <string name="library_close">닫기</string>
+    <string name="library_camera_permission_required">사진을 촬영하려면 카메라 권한이 필요합니다</string>
+    <string name="library_empty_pic_message">이 라이브러리에 이미지가 없습니다!</string>
+
+
+    <!--  Generation  -->
+    <string name="generation_title_masking_layout">마스킹 &amp; 레이아웃…</string>
+    <string name="generation_subtitle_masking_layout">피사체 분리와 장면 설정을 관리하고 있습니다</string>
+    <string name="generation_title_background_cleanup">배경 정리…</string>
+    <string name="generation_subtitle_background_cleanup">배경을 제거하고 가장자리를 다듬는 중입니다. 잠시만요, 거의 완성됩니다!</string>
+    <string name="generation_title_denoise_texture">노이즈 제거 &amp; 텍스처 처리</string>
+    <string name="generation_subtitle_denoise_texture">노이즈를 최소화하면서 부드러운 디테일을 추가하고 있습니다. 정밀하게 다듬는 중입니다</string>
+    <string name="generation_title_lighting_color">조명 &amp; 색상 처리…</string>
+    <string name="generation_subtitle_lighting_color">조명을 조정하고 톤을 미세 조정하여 결과물에 세련된 외관을 만들어 줍니다</string>
+    <string name="generation_title_final_polish">최종 다듬기…</string>
+    <string name="generation_subtitle_final_polish">마지막 마무리를 진행 중입니다. 곧 확인하실 수 있습니다</string>
+
+    <!--  Loading  -->
+    <string name="loading_prompt_title">최종 다듬기…</string>
+    <string name="loading_prompt_description">마지막 디테일을 조정하는 중 — 곧 보실 수 있습니다.</string>
+    <string name="loading_speedup">50%% 더 빠르게 하시겠습니까?</string>
+    <string name="loading_thumbnail_title">썸네일 생성 중</string>
+    <string name="loading_thumbnail_description">노래의 분위기에 맞는 비주얼을 만드는 중</string>
+    <string name="loading_song_title">노래가 만들어지고 있습니다</string>
+    <string name="loading_song_description">지금 시작하여 멜로디에 생명을 불어넣으세요.</string>
+
+    <!-- Home Screen -->
+    <string name="home_settings">설정</string>
+    <string name="home_tab_home">홈</string>
+    <string name="home_tab_create_image">이미지 스튜디오</string>
+    <string name="home_tab_create_video">비디오 스튜디오</string>
+
+    <!-- Category Section -->
+    <string name="category_more">더보기</string>
+    <string name="badge_hot">HOT</string>
+    <string name="badge_trending">Trending</string>
+
+    <!-- Feature Cards -->
+    <string name="feature_text_to_image">텍스트를 이미지로\n생성</string>
+    <string name="feature_image_to_image">이미지를 이미지로\n생성</string>
+    <string name="feature_image_to_video">이미지를 비디오로 생성</string>
+
+    <!-- Category Detail Screen -->
+    <string name="detail_back">뒤로</string>
+    <string name="detail_error_load_items">항목 로드에 실패했습니다</string>
+
+
+
+    <!--  Setting  -->
+    <string name="setting_card_pro">Pro 플랜을 사용 중입니다</string>
+    <string name="pro_plan">Pro 플랜</string>
+    <string name="setting_card_free">내면의 아티스트를 깨우세요</string>
+    <string name="go_pro">Pro 가입하기</string>
+    <string name="privacy_policy">개인정보 처리방침</string>
+    <string name="languages">언어</string>
+    <string name="term_of_service">서비스 약관</string>
+    <string name="cancel_subscription">구독 취소</string>
+
+    <!--  BottomSheet  -->
+    <string name="bottomsheet_network_error_title">인터넷 연결 없음</string>
+    <string name="bottomsheet_network_error_content">다시 시도하거나 홈으로 돌아가 더 많은 프리미엄 선택을 발견해보세요.</string>
+    <string name="bottomsheet_generate_fail_title">오류가 발생했습니다</string>
+    <string name="bottomsheet_generate_fail_content">이번에는 이미지를 생성하지 못했지만 걱정하지 마세요—보통 금방 해결됩니다. 잠시 후 다시 시도해보세요!</string>
+    <string name="bottomsheet_request_download_title">다운로드 권한 허용</string>
+    <string name="bottomsheet_request_download_content">이미지 및 비디오를 내보내고, 저장하고, 보관하려면 다운로드 권한이 필요합니다.</string>
+    <string name="bottomsheet_result_error_title">결과가 안전합니다!</string>
+    <string name="bottomsheet_result_error_content">미디어가 준비되었지만 연결 문제가 있습니다. 다시 연결하여 확인하세요.</string>
+
+    <!--  Action  -->
+    <string name="try_again">다시 시도</string>
+    <string name="go_back">돌아가기</string>
+    <string name="try_another_one">다른 것 시도하기</string>
+    <string name="download">다운로드</string>
+    <string name="retry">재시도</string>
+
+    <!--  Result  -->
+    <string name="result_title">결과</string>
+    <string name="result_report">신고</string>
+    <!--  Permission  -->
+    <string name="permission_gallery_title">권한 필요</string>
+    <string name="permission_gallery_settings_message">이 기능을 사용하려면 설정에서 사진 접근을 허용해주세요.</string>
+    <string name="permission_open_settings">설정 열기</string>
+    <string name="permission_cancel">취소</string>
+    <string name="permission_need_photos_title">사진 접근 권한 허용</string>
+    <string name="permission_need_photos_description">계속하려면 사진 접근 권한을 허용해 주세요.</string>
+    <string name="permission_allow_accept">접근 허용</string>
+    <string name="permission_reject">거부</string>
+
+    <string name="fake_loading_text">사진을 처리하는 중...</string>
+
+    <!--  Toast  -->
+    <string name="toast_download_success">기기에 저장되었습니다</string>
+    <string name="toast_download_fail">다운로드 실패. 다시 시도해주세요</string>
+    <string name="load_ads_failure">오류가 발생했습니다. 다시 시도해주세요</string>
+    <string name="back_to_style">스타일로 돌아가기</string>
+    <string name="pro">Pro</string>
+    <string name="top_title_home">앱 이름</string>
+    <string name="top_title_image">이미지 스튜디오</string>
+    <string name="top_title_video">비디오 스튜디오</string>
+    <string name="back_to_home">다른 것 시도하기</string>
+    <string name="txt_back_to_home">홈으로 돌아가기</string>
+    <string name="setting">설정</string>
+    <string name="get_pro_now">Pro 플랜</string>
+    <string name="you_a_pro">Pro 플랜을 사용 중입니다</string>
+    <string name="get_pro_now_content">독점 Premium 기능을 위해 Pro로 업그레이드</string>
+    <string name="you_a_pro_content">이제 모든 프리미엄 기능에 접근할 수 있습니다.</string>
+    <string name="settings">설정</string>
+    <string name="subscription">구독</string>
+    <string name="try_now">지금 시도</string>
+
+    <string name="i2i_tittle">이미지에서 이미지로</string>
+    <string name="i2i_sub_tittle">사진을 완전히 새로운 스타일로 변환하세요.</string>
+    <string name="t2i_tittle">텍스트에서 이미지로</string>
+    <string name="t2i_sub_tittle">몇 초 만에 당신의 텍스트를 멋진 시각 자료로 바꿔보세요.</string>
+    <string name="i2v_tittle">이미지에서 비디오로</string>
+    <string name="i2v_sub_tittle">부드러운 움직임으로 이미지에 생동감을 불어넣으세요.</string>
+
+    <!-- Rating -->
+    <string name="str_rate_rate_app_title">앱이 마음에 드시나요?</string>
+    <string name="str_rate_rate_description">더 나은 경험을 위해 평가해 주세요. 감사합니다.</string>
+    <string name="str_rate_content_rate_1_star">소중한 의견을 기다릴게요</string>
+    <string name="str_rate_content_rate_2_star">더 나은 경험을 제공하겠습니다</string>
+    <string name="str_rate_content_rate_3_star">더욱 좋아질 수 있도록 최선을 다하고 있어요.</string>
+    <string name="str_rate_content_rate_4_star">저희 앱을 즐겨 사용해 주셔서 기쁩니다</string>
+    <string name="str_rate_content_rate_5_star">저희 앱을 정말 좋아해 주셔서 매우 기쁩니다.</string>
+    <string name="rating_the_best_we_can_get">우리가 받을 수 있는 최고의 평가 :)</string>
+    <string name="str_rate_rate_us">평가하기</string>
+    <string name="str_rate_rate_on_google_play">평가하기</string>
+    <string name="str_rate_content_tag_rating">충돌 및 버그, 사용 경험, 품질, 인터페이스</string>
+    <string name="str_rate_crashes_bugs">충돌 및 버그</string>
+    <string name="str_rate_others">기타</string>
+    <string name="str_rate_suggestion">제안</string>
+    <string name="str_rate_oh_no">아, 이런!</string>
+    <string name="str_rate_thank_you">감사합니다!</string>
+    <string name="str_rate_love_you_so_much">정말 큰 사랑에 감사드려요!</string>
+    <string name="str_rate_rating_description_default">더 나은 경험을 위해 평가해 주세요. 감사합니다.</string>
+    <string name="str_rate_rating_description_high">저희 앱을 정말 좋아해 주셔서 매우 기쁩니다.</string>
+    <string name="str_rate_rating_description_low">소중한 의견을 기다릴게요</string>
+    <string name="str_rate_feedback_title">피드백을 보내 주세요!</string>
+    <string name="str_rate_feedback_description">버그를 발견하셨나요? 제안이 있으신가요? 아래 양식을 작성해 주시면 확인하겠습니다!</string>
+    <string name="str_rate_feedback_content_hint">여기에 피드백을 입력해 주세요! (최소 %1$d자)</string>
+    <string name="str_rate_feedback_content_require">피드백은 최소 %1$d자 이상이어야 합니다</string>
+    <string name="str_rate_upload_photos">사진 업로드</string>
+    <string name="str_rate_submit">평가하기</string>
+    <string name="ratinglow_title">피드백을 보내 주세요!</string>
+    <string name="ratinglow_description">버그를 발견하셨나요? 제안이 있으신가요? 아래 양식을 작성해 주시면 확인하겠습니다!</string>
+    <string name="ratinglow_placeholder">여기에 피드백을 입력해 주세요! (최소 6자)</string>
+    <string name="ratinglow_rate_bt">평가하기</string>
+    <string name="ratinglow_upload_bt">사진 업로드</string>
+
+
+    <string name="reason_chip_1">충돌 및 버그</string>
+    <string name="reason_chip_2">사용 경험</string>
+    <string name="reason_chip_3">품질</string>
+    <string name="reason_chip_4">인터페이스</string>
+
+    <!--  Report  -->
+    <string name="report_content_title">이미지/동영상 신고</string>
+    <string name="report_reason_inaccurate_result">부정확한 결과</string>
+    <string name="report_reason_wrong_style">잘못된 스타일</string>
+    <string name="report_reason_low_quality">낮은 품질</string>
+    <string name="report_reason_offensive_content">불쾌하거나 부적절한 콘텐츠</string>
+    <string name="report_reason_copyright_issue">저작권 또는 초상권 문제</string>
+    <string name="report_reason_other">기타</string>
+    <string name="report_content_placeholder">피드백을 여기에 입력하세요! (최소 6자)</string>
+    <string name="send_report">신고 보내기</string>
+    <string name="toast_report_sent_success">신고가 성공적으로 전송되었습니다</string>
+    <string name="toast_report_send_failed">신고 전송에 실패했습니다. 다시 시도해 주세요</string>
+
+    <!-- Uninstall and Reason Screens translated automatically -->
+    <string name="uninstall_title">떠나신다니 아쉽습니다</string>
+    <string name="uninstall_description">더 나은 서비스를 위해 무엇이 문제였는지 공유해 주시겠어요?</string>
+    <string name="uninstall_description_reload_bt">앱이 작동하지 않음</string>
+    <string name="uninstall_description_access_bt">액세스할 수 없음</string>
+    <string name="uninstall_description_try_againt_bt">사진을 생성할 수 없음</string>
+    <string name="uninstall_title_reload_bt">새로고침</string>
+    <string name="uninstall_title_access_bt">액세스</string>
+    <string name="uninstall_title_try_again_bt">다시 시도</string>
+    <string name="uninstall_title_don_uninstall_bt">아직 제거하지 않음</string>
+    <string name="uninstall_title_uninstall_bt">그래도 제거하고 싶음</string>
+    <string name="uninstall_bt">제거</string>
+    <string name="reason_screen_title">제거하시는 이유가 무엇인가요?</string>
+    <string name="reason_music_results_not_good">사진 결과가 좋지 않음</string>
+    <string name="reason_generation_not_as_expected">앱이 내 의도대로 생성하지 않음</string>
+    <string name="reason_generation_too_slow">너무 느리거나 생성하는 데 너무 오래 걸림</string>
+    <string name="reason_too_many_ads">광고가 너무 많음</string>
+    <string name="reason_hard_to_use">사용하기 어렵거나 혼란스러움</string>
+    <string name="reason_not_enough_free_features">무료 기능이 충분하지 않음</string>
+    <string name="reason_found_better_app">더 나은 앱을 찾음</string>
+    <string name="reason_other">기타 이유</string>
+    <string name="thank_u_title">훌륭한 파트너입니다</string>
+    <string name="thank_u_description">귀하의 피드백은 앱을 개선하는 원동력입니다</string>
+    <string name="dialog_cancel">취소</string>
+    <string name="shortcut_uninstall">제거</string>
+    <string name="shortcut_create_image">이미지 만들기</string>
+
+    <!-- Question Screens translated automatically -->
+    <string name="question_title">어떤 스타일이 당신의 비전에 맞나요?</string>
+    <string name="question_1">글로우 업 스타일</string>
+    <string name="question_2">헤어스타일 변경</string>
+    <string name="question_3">미래의 아기</string>
+    <string name="question_4">의상 변경</string>
+    <string name="prepare_title">나만의 AI 스튜디오 맞춤 설정 중…</string>
+    <string name="prepare_sub_title">나만의 맞춤형 창의적 환경을 구축하는 중입니다.</string>
+    <string name="uninstall_library_access_granted">라이브러리 액세스가 이미 허용됨</string>
+    <!-- Welcome Header -->
+    <string name="welcome_header_create">만들기</string>
+    <string name="welcome_header_magic">AI로 마법 같은 경험</string>
+</resources>

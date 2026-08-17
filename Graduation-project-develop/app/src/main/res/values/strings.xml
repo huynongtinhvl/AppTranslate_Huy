@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Language Translator</string>
+    <string name="app_name_single" translatable="false">Translator</string>
+    <string name="title_ad_layout_native" translatable="false">Ad</string>
+    <string name="skip_ads">Skip Ad</string>
+    <string name="fcm_notification_channel" translatable="false">FCMChannelId</string>
+    <string name="fcm_notification_name" translatable="false">FCMChannelName</string>
+    <string name="exit_notification_channel_id" translatable="false">exit_channel</string>
+    <string name="exit_notification_channel_name" translatable="false">Exit Notification</string>
+    <!-- Share intent message ("%s" = Play Store URL) -->
+    <string name="share_app_message">Check out Language Translator: %s</string>
+
+    <!--  Language  -->
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_french" translatable="false">Français</string>
+    <string name="language_marathi" translatable="false">मराठी (India)</string>
+    <string name="language_spanish" translatable="false">Español</string>
+    <string name="language_chinese" translatable="false">Chinese</string>
+    <string name="language_portuguese_pt" translatable="false">Português (Portugal)</string>
+    <string name="language_russian" translatable="false">Русский</string>
+    <string name="language_indonesian" translatable="false">Indonesian</string>
+    <string name="language_filipino" translatable="false">Philippines</string>
+    <string name="language_bengali" translatable="false">বাংলা</string>
+    <string name="language_portuguese_br" translatable="false">Português (Brazil)</string>
+    <string name="language_afrikaans" translatable="false">Afrikaans</string>
+    <string name="language_german" translatable="false">Deutsch</string>
+    <string name="language_english_ca" translatable="false">Canada</string>
+    <string name="language_english_gb" translatable="false">English</string>
+    <string name="language_korean" translatable="false">Korean</string>
+    <string name="language_dutch" translatable="false">Dutch</string>
+    <string name="language_title">Choose Language</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_splash_loading">Loading...</string>
+    <string name="home_empty_state_message">There was an issue loading the content. Please give it another try.</string>
+    <string name="home_empty_state_button">Try again</string>
+    <string name="prepare_loading_title">Preparing your experience…</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <!-- SDK 2.0.0 onboarding strings (legacy, kept for compatibility with VslTemplate4 SDK) -->
+    <string name="onb_1_title">Translate anywhere, anytime</string>
+    <string name="onb_1_des">Type or speak — instant translation across 50+ languages</string>
+    <string name="onb_2_title">Point and translate</string>
+    <string name="onb_2_des">Use your camera to read signs, menus, and documents in any language</string>
+
+    <string name="onboarding_title_page_1">Translate anywhere, anytime</string>
+    <string name="onboarding_des_page_1">Type or speak — instant translation across 50+ languages</string>
+    <string name="onboarding_title_page_2">Point and translate</string>
+    <string name="onboarding_des_page_2">Use your camera to read signs, menus, and documents in any language</string>
+    <string name="onboarding_title_page_3">Save and revisit</string>
+    <string name="onboarding_des_page_3">Mark translations as favorites and access your full history anytime</string>
+    <string name="onboarding_title_page_4">Real-time conversation</string>
+    <string name="onboarding_des_page_4">Speak naturally and get your conversation translated live</string>
+    <string name="onboarding_title_page_5">Save and revisit</string>
+    <string name="onboarding_des_page_5">Mark translations as favorites and access your full history anytime</string>
+
+    <!-- Rating -->
+    <string name="str_rate_rate_app_title">Do you like the app?</string>
+    <string name="str_rate_rate_description">Please rate us to enhance your experience. Thank you</string>
+    <string name="str_rate_content_rate_1_star">We\'ll value your feedback</string>
+    <string name="str_rate_content_rate_2_star">We\'ll improve your experience</string>
+    <string name="str_rate_content_rate_3_star">We\'re committed to making it even better.</string>
+    <string name="str_rate_content_rate_4_star">We\'re delighted that you enjoy using our app</string>
+    <string name="str_rate_content_rate_5_star">We are thrilled to hear that you love our app.</string>
+    <string name="rating_the_best_we_can_get">The best we can get :)</string>
+    <string name="str_rate_rate_us">RATE</string>
+    <string name="str_rate_rate_on_google_play">RATE</string>
+    <string name="str_rate_content_tag_rating">Crashes &amp; Bugs, Experience, Quality, Interface</string>
+    <string name="str_rate_crashes_bugs">Crashes &amp; Bugs</string>
+    <string name="str_rate_others">Others</string>
+    <string name="str_rate_suggestion">Suggestion</string>
+    <string name="str_rate_oh_no">Oh, no!</string>
+    <string name="str_rate_thank_you">Thank you!</string>
+    <string name="str_rate_love_you_so_much">Love you so much!</string>
+    <string name="str_rate_rating_description_default">Please rate us to enhance your experience. Thank you</string>
+    <string name="str_rate_rating_description_high">We are thrilled to hear that you love our app.</string>
+    <string name="str_rate_rating_description_low">We\'ll value your feedback</string>
+    <string name="str_rate_feedback_title">Send us some feedbacks!</string>
+    <string name="str_rate_feedback_description">Found a bug? Have a suggestion? Fill out the form below and we’ll take a look!</string>
+    <string name="str_rate_feedback_content_hint">Enter your feedback here! (min %1$d characters)</string>
+    <string name="str_rate_feedback_content_require">Your feedback must contain at least %1$d characters</string>
+    <string name="str_rate_upload_photos">Upload photos</string>
+    <string name="str_rate_submit">RATE</string>
+    <string name="ratinglow_title">Send us some feedbacks!</string>
+    <string name="ratinglow_description">Found a bug? Have a suggestion? Fill out the form below and we\'ll take a look!</string>
+    <string name="ratinglow_placeholder">Enter your feedback here! (min 6 characters)</string>
+    <string name="ratinglow_rate_bt">RATE</string>
+    <string name="ratinglow_upload_bt">Upload photos</string>
+    <string name="reason_chip_1">Crashes &amp; Bugs</string>
+    <string name="reason_chip_2">Experience</string>
+    <string name="reason_chip_3">Quality</string>
+    <string name="reason_chip_4">Interface</string>
+
+    <!--  Report  -->
+    <string name="report_content_title">Report Image/ Video</string>
+    <string name="report_reason_inaccurate_result">Inaccurate result</string>
+    <string name="report_reason_wrong_style">Wrong style</string>
+    <string name="report_reason_low_quality">Low quality</string>
+    <string name="report_reason_offensive_content">Offensive or inappropriate content</string>
+    <string name="report_reason_copyright_issue">Copyright or likeness issue</string>
+    <string name="report_reason_other">Other</string>
+    <string name="report_content_placeholder">Enter you feedback here! (min 6 characters)</string>
+    <string name="send_report">Send Report</string>
+    <string name="toast_report_sent_success">Report sent successfully</string>
+    <string name="toast_report_send_failed">Report send failed. Please try again</string>
+
+
+    <!-- Create Image -->
+    <string name="create_image_title_text_to_image">Text to Image</string>
+    <string name="create_image_title_image_to_video">Image to Video</string>
+    <string name="create_image_title_image_to_image">Image to Image</string>
+    <string name="create_image_prompt_label">What do you want to create?</string>
+    <string name="create_image_prompt_placeholder">A pretty girl,...</string>
+    <string name="create_image_prompt_counter">%1$d/%2$d</string>
+    <string name="create_image_style_section_title">Image Style</string>
+    <string name="create_image_upload_label">Upload image</string>
+    <string name="create_image_upload_placeholder">Tap To Upload</string>
+    <string name="create_image_generate_button">Generate</string>
+    <string name="create_image_error_empty_prompt">Please enter a prompt</string>
+
+    <!-- Ad Modal -->
+    <string name="ad_modal_title">Unlock Your Creation</string>
+    <string name="ad_modal_title_image">Unlock Your Creation</string>
+    <string name="ad_modal_title_video">Unlock Your Creation</string>
+    <string name="ad_modal_description">Prepare to unleash your amazing idea! Check out these ads to kick things off, or consider upgrading to Premium for unlimited, ad-free creativity.</string>
+    <string name="ad_modal_unlock_now">Unlock Now</string>
+    <string name="ad_modal_watch_ads">Watch Ads (%1$d/%2$d)</string>
+    <string name="ad_modal_remove_ads">Unlock With Premium</string>
+    <string name="ad_modal_pro_badge">PRO</string>
+
+    <string name="daily_limit_description">Upgrade to Premium for endless image and video creations, or return tomorrow for additional free credits.</string>
+    <string name="daily_limit_title">You\'ve hit your daily free limit.</string>
+
+    <!-- Accessibility -->
+    <string name="content_description_back">Back</string>
+    <string name="content_description_selected">Selected</string>
+    <string name="content_description_upload">Upload</string>
+    <string name="content_description_remove_image">Remove image</string>
+    <string name="content_description_preview">Preview</string>
+
+    <!-- Library -->
+    <string name="library_all_photos">All Photos</string>
+    <string name="library_album">Album</string>
+    <string name="library_camera">Camera</string>
+    <string name="library_confirm">Confirm (%1$d)</string>
+    <string name="library_confirm_with_limit">Confirm (%1$d/%2$d)</string>
+    <string name="library_max_limit_toast">Maximum %1$d images allowed</string>
+    <string name="library_select_required_toast">Please select %1$d images</string>
+    <string name="library_back">Back</string>
+    <string name="library_select_folder">Select folder</string>
+    <string name="library_selected">Selected</string>
+    <string name="library_close">Close</string>
+    <string name="library_camera_permission_required">Camera permission is required to take photos</string>
+    <string name="library_empty_pic_message">This library is missing all images!</string>
+
+
+    <!--  Generation  -->
+    <string name="generation_title_masking_layout">Masking &amp; Layout…</string>
+    <string name="generation_subtitle_masking_layout">Managing the separation of subjects and the scene setup for you</string>
+    <string name="generation_title_background_cleanup">Background Cleanup…</string>
+    <string name="generation_subtitle_background_cleanup">Removing the background and smoothing out the edges, just a moment, it\'s all coming together!</string>
+    <string name="generation_title_denoise_texture">Denoise &amp; Texture Pass</string>
+    <string name="generation_subtitle_denoise_texture">Minimizing noise while incorporating gentle details, it\'s all about refining with precision</string>
+    <string name="generation_title_lighting_color">Lighting &amp; Color Pass…</string>
+    <string name="generation_subtitle_lighting_color">Adjusting the lighting and fine-tuning the tones can create a polished appearance for your result</string>
+    <string name="generation_title_final_polish">Final Polish…</string>
+    <string name="generation_subtitle_final_polish">Finalizing the last touches, we’re nearly set for your review</string>
+
+    <!--  Loading  -->
+    <string name="loading_prompt_title">Final Polish…</string>
+    <string name="loading_prompt_description">Tuning the last details — almost ready for you to see.</string>
+    <string name="loading_speedup">Speed up 50%% quicker?</string>
+    <string name="loading_thumbnail_title">Generating Your Thumbnail</string>
+    <string name="loading_thumbnail_description">Crafting visuals that match your song\’s mood</string>
+    <string name="loading_song_title">Your song is taking shape</string>
+    <string name="loading_song_description">Start now and bring your melody to life.</string>
+
+    <!-- Home Screen -->
+    <string name="home_settings">Settings</string>
+    <string name="home_tab_home">Home</string>
+    <string name="home_tab_create_image">Image Studio</string>
+    <string name="home_tab_create_video">Video Studio</string>
+
+    <!-- Category Section -->
+    <string name="category_more">More</string>
+    <string name="badge_hot">HOT</string>
+    <string name="badge_trending">Trending</string>
+
+    <!-- Feature Cards -->
+    <string name="feature_text_to_image">Text to Image\nGenerate</string>
+    <string name="feature_image_to_image">Image to Image\nGenerate</string>
+    <string name="feature_image_to_video">Image to Video Generate</string>
+
+    <!-- Category Detail Screen -->
+    <string name="detail_back">Back</string>
+    <string name="detail_error_load_items">Failed to load items</string>
+
+
+
+    <!--  Setting  -->
+    <string name="setting_card_pro">You’re using Pro Plan</string>
+    <string name="pro_plan">Pro Plan</string>
+    <string name="setting_card_free">Unlock your Inner Artist</string>
+    <string name="go_pro">Go Pro</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="languages">Languages</string>
+    <string name="term_of_service">Term of Service</string>
+    <string name="cancel_subscription">Cancel Subscription</string>
+
+    <!--  BottomSheet  -->
+    <string name="bottomsheet_network_error_title">No Internet Connection</string>
+    <string name="bottomsheet_network_error_content">Try again or return to Home to discover more premium choices.</string>
+    <string name="bottomsheet_generate_fail_title">An Error Occurred</string>
+    <string name="bottomsheet_generate_fail_content">We weren\'t able to generate your image this time, but no need to worry—this is typically fixed quickly. Try again shortly!</string>
+    <string name="bottomsheet_request_download_title">Allow Download Permisson</string>
+    <string name="bottomsheet_request_download_content">Download permission is required to export, save, and store your images and videos.</string>
+    <string name="bottomsheet_result_error_title">Your Result is Safe!</string>
+    <string name="bottomsheet_result_error_content">Your media is prepared, but there\'s a connectivity problem. Reconnect to view it.</string>
+
+    <!--  Action  -->
+    <string name="try_again">Try again</string>
+    <string name="go_back">Go Back</string>
+    <string name="try_another_one">Try Another One</string>
+    <string name="download">Download</string>
+    <string name="retry">Retry</string>
+
+    <!--  Result  -->
+    <string name="result_title">Result</string>
+    <string name="result_report">Report</string>
+
+    <!--  Permission  -->
+    <string name="permission_gallery_title">Permission Required</string>
+    <string name="permission_gallery_settings_message">Please enable photo access in Settings to use this feature.</string>
+    <string name="permission_open_settings">Open Settings</string>
+    <string name="permission_cancel">Cancel</string>
+    <string name="permission_need_photos_title">Grant Permission for Photo Access</string>
+    <string name="permission_need_photos_description">Please grant permission to access your photos to continue.</string>
+    <string name="permission_allow_accept">Allow Access</string>
+    <string name="permission_reject">Reject</string>
+
+    <!-- Microphone Permission -->
+    <string name="permission_need_mic_title">Grant Microphone Permission</string>
+    <string name="permission_need_mic_description">Microphone access is required for voice input and speech recognition.</string>
+
+    <!-- Camera Permission -->
+    <string name="permission_need_camera_title">Grant Camera Permission</string>
+    <string name="permission_need_camera_description">Camera access is required to take and translate photos.</string>
+
+    <!-- Notification Permission -->
+    <string name="permission_need_notification_title">Grant Notification Permission</string>
+    <string name="permission_need_notification_description">Notification access is required to remind you of upcoming tasks.</string>
+
+    <string name="fake_loading_text">Your Photo is being processed...</string>
+
+    <!--  Toast  -->
+    <string name="toast_download_success">Saved to your device</string>
+    <string name="toast_download_fail">Download failed. Please try again</string>
+    <string name="load_ads_failure">There’s an error. Please try again</string>
+    <string name="back_to_style">Back to styles</string>
+    <string name="pro">Pro</string>
+    <string name="top_title_home">App Name</string>
+    <string name="top_title_image">Image Studio</string>
+    <string name="top_title_video">Video Studio</string>
+    <string name="back_to_home">Try Another One</string>
+    <string name="txt_back_to_home">Back to Home</string>
+    <string name="setting">Settings</string>
+    <string name="get_pro_now">Pro Plan</string>
+    <string name="you_a_pro">You’re using Pro Plan</string>
+    <string name="get_pro_now_content">Upgrade to Pro for Exclusive Premium Features</string>
+    <string name="you_a_pro_content">You now have access to all premium features.</string>
+    <string name="settings">SETTINGS</string>
+    <string name="subscription">SUBSCRIPTION</string>
+    <string name="try_now">Try Now</string>
+
+    <string name="i2i_tittle">Image to Image</string>
+    <string name="i2i_sub_tittle">Transform any photo into a whole new style.</string>
+    <string name="t2i_tittle">Text to Image</string>
+    <string name="t2i_sub_tittle">Turn your words into stunning visuals in seconds.</string>
+    <string name="i2v_tittle">Image to Video</string>
+    <string name="i2v_sub_tittle">Bring your images to life with smooth motion.</string>
+
+    <!-- Uninstall Screen -->
+    <string name="uninstall_title">We’re sorry to see you go</string>
+    <string name="uninstall_description">Can you share what went wrong so we can improve?</string>
+    <string name="uninstall_description_reload_bt">The app didn\'t work</string>
+    <string name="uninstall_description_access_bt">Can\'t Access</string>
+    <string name="uninstall_description_try_againt_bt">Can\'t Generate Photo</string>
+    <string name="uninstall_title_reload_bt">Reload</string>
+    <string name="uninstall_title_access_bt">Access</string>
+    <string name="uninstall_title_try_again_bt">Try Again</string>
+    <string name="uninstall_title_don_uninstall_bt">Don\'t uninstall yet</string>
+    <string name="uninstall_title_uninstall_bt">Still want to uninstall</string>
+    <string name="uninstall_bt">Uninstall</string>
+    <string name="uninstall_library_access_granted">Library access already granted</string>
+
+    <!-- Why Do You Uninstall Screen -->
+    <string name="reason_screen_title">Why do you uninstall?</string>
+    <string name="reason_music_results_not_good">The photo results weren\'t good</string>
+    <string name="reason_generation_not_as_expected">The app didn\'t generate how I wanted</string>
+    <string name="reason_generation_too_slow">Too slow or took too long to generate</string>
+    <string name="reason_too_many_ads">Too many ads</string>
+    <string name="reason_hard_to_use">Hard to use / confusing</string>
+    <string name="reason_not_enough_free_features">Not enough free features</string>
+    <string name="reason_found_better_app">Found a better app</string>
+    <string name="reason_other">Other reasons</string>
+
+    <!-- Thank You Screen -->
+    <string name="thank_u_title">You are a great partner</string>
+    <string name="thank_u_description">Your feedback is what drives us to make the app even better</string>
+
+    <!-- Shared -->
+    <string name="dialog_cancel">Cancel</string>
+    <string name="shortcut_uninstall">Uninstall</string>
+    <string name="shortcut_create_image">Create an Image</string>
+
+    <string name="question_title">Which style fits your vision?</string>
+    <string name="question_1">Glow Up Style</string>
+    <string name="question_2">Change Hairstyle</string>
+    <string name="question_3">Future Baby</string>
+    <string name="question_4">Change Outfit</string>
+    <string name="prepare_title">Personalizing your AI studio…</string>
+    <string name="prepare_sub_title">Building your personalized creative environment.</string>
+    <string name="welcome_header_create">Create</string>
+    <string name="welcome_header_magic">Magic With AI</string>
+
+    <!-- Translator: App-level strings -->
+    <string name="conversation">Conversation</string>
+    <string name="camera">Camera</string>
+    <string name="translate">Translate</string>
+    <string name="history">History</string>
+    <string name="favorite">Favorite</string>
+    <string name="chat">Chat</string>
+    <string name="thank_you_for_using_our_app">Thank you for using our app!</string>
+
+    <!-- Translator: Base Components strings -->
+    <string name="choose_language">Choose Language</string>
+    <string name="text_copied">Text copied</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">Ok</string>
+    <string name="accept">Accept</string>
+    <string name="deny">Deny</string>
+    <string name="automatic_language_detection">Automatic Language Detection</string>
+
+    <!-- Translator: Text Translator strings -->
+    <string name="text_translator">Text Translator</string>
+    <string name="enter_text_here">Enter text here...</string>
+    <string name="please_enter_text">Please enter text</string>
+
+    <!-- Translator: Camera Translator strings -->
+    <string name="camera_translator">Camera Translator</string>
+    <string name="preview">Preview</string>
+
+    <!-- Translator: Conversation strings -->
+    <string name="click_the_microphone_to_start_a_conversation">Click the microphone to start a conversation</string>
+
+    <!-- Translator: Favorite/History strings -->
+    <string name="empty">Empty</string>
+
+    <!-- Translator: Tab labels (used by HomeScreen BottomNav in Phase 8) -->
+    <string name="tab_translate">Translate</string>
+    <string name="tab_camera">Camera</string>
+    <string name="tab_conversation">Conversation</string>
+    <string name="tab_history">History</string>
+    <string name="tab_favorite">Favorite</string>
+
+    <!-- Translator: Drawer labels -->
+    <string name="drawer_rate">Rate Us</string>
+    <string name="drawer_share">Share App</string>
+    <string name="drawer_privacy">Privacy Policy</string>
+    <string name="drawer_terms">Terms of Service</string>
+    <string name="drawer_subscription">Subscription</string>
+    <string name="drawer_checklist">My Tasks</string>
+
+    <!-- Translator: Empty states -->
+    <string name="empty_history">No history yet</string>
+    <string name="empty_favorite">No favorites yet</string>
+    <string name="empty_history_description">Your translation history will appear here</string>
+    <string name="empty_favorite_description">Tap the star icon to save your favorite translations</string>
+
+    <!-- Translator: Common actions -->
+    <string name="action_translate">Translate</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_swap">Swap</string>
+    <string name="action_speak">Speak</string>
+    <string name="action_listen">Listen</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_capture">Capture</string>
+    <string name="action_flash">Flash</string>
+    <string name="action_open_gallery">Open gallery</string>
+    <string name="action_favorite">Favorite</string>
+
+    <!-- Translator: Camera Translator + Preview screens -->
+    <string name="preview_translate">Camera Translate</string>
+    <string name="toast_image_processing_failed">Image processing failed</string>
+
+    <!-- Translator: Input hints -->
+    <string name="hint_input_text">Enter text to translate</string>
+    <string name="hint_search_language">Search language</string>
+
+    <!-- Translator: Onboarding text (will be used in Phase 9) -->
+    <string name="translator_onb_1_title">Translate anywhere, anytime</string>
+    <string name="translator_onb_1_des">Type or speak — instant translation across 50+ languages</string>
+    <string name="translator_onb_2_title">Point and translate</string>
+    <string name="translator_onb_2_des">Use your camera to read signs, menus, and documents in any language</string>
+    <string name="translator_onb_4_title">Real-time conversation</string>
+    <string name="translator_onb_4_des">Speak naturally and get your conversation translated live</string>
+
+    <!-- Translator: Toast / feedback messages -->
+    <string name="toast_copied">Copied to clipboard</string>
+    <string name="toast_translate_failed">Translation failed. Please try again.</string>
+    <string name="toast_no_network">No internet connection</string>
+    <string name="toast_speech_permission_required">Microphone permission required</string>
+    <string name="toast_camera_permission_required">Camera permission required</string>
+</resources>

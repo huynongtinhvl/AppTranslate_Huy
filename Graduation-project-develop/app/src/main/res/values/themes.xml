@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ImageGenerator" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <style name="Theme.ImageGenerator" parent="Base.Theme.ImageGenerator" />
+
+    <!-- ShapeAppearance overlay used by restored ShapeableImageView in layout_ad_native_lfo_normal.xml -->
+    <style name="Rounded8ImageShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+</resources>

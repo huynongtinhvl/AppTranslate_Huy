@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Sorapix: AI Photo Editor</string>
+    <string name="fcm_notification_channel" translatable="false">FCMChannelId</string>
+    <string name="fcm_notification_name" translatable="false">FCMChannelName</string>
+    <string name="exit_notification_channel_id" translatable="false">exit_channel</string>
+    <string name="exit_notification_channel_name" translatable="false">Exit Notification</string>
+    <string name="title_ad_layout_native" translatable="false">Ad</string>
+
+    <!-- FB token -->
+
+    <!--  Language  -->
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_french" translatable="false">Français</string>
+    <string name="language_marathi" translatable="false">मराठी (India)</string>
+    <string name="language_spanish" translatable="false">Español</string>
+    <string name="language_chinese" translatable="false">Chinese</string>
+    <string name="language_portuguese_pt" translatable="false">Português (Portugal)</string>
+    <string name="language_russian" translatable="false">Русский</string>
+    <string name="language_indonesian" translatable="false">Indonesian</string>
+    <string name="language_filipino" translatable="false">Philippines</string>
+    <string name="language_bengali" translatable="false">বাংলা</string>
+    <string name="language_portuguese_br" translatable="false">Português (Brazil)</string>
+    <string name="language_afrikaans" translatable="false">Afrikaans</string>
+    <string name="language_german" translatable="false">Deutsch</string>
+    <string name="language_english_ca" translatable="false">Canada</string>
+    <string name="language_english_gb" translatable="false">English</string>
+    <string name="language_korean" translatable="false">Korean</string>
+    <string name="language_dutch" translatable="false">Dutch</string>
+    <string name="language_title">Pilih Bahasa</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_splash_loading">Memuat...</string>
+    <string name="home_empty_state_message">Terjadi masalah saat memuat konten. Silakan coba lagi.</string>
+    <string name="home_empty_state_button">Coba lagi</string>
+    <string name="prepare_loading_title">Menyiapkan pengalaman Anda…</string>
+    <string name="onboarding_next">Berikutnya</string>
+    <string name="onboarding_get_started">Mulai</string>
+
+
+    <!-- Create Image -->
+    <string name="create_image_title_text_to_image">Teks ke Gambar</string>
+    <string name="create_image_title_image_to_video">Gambar ke Video</string>
+    <string name="create_image_title_image_to_image">Gambar ke Gambar</string>
+    <string name="create_image_prompt_label">What do you want to create?</string>
+    <string name="create_image_prompt_placeholder">Apa yang Anda pikirkan?</string>
+    <string name="create_image_prompt_counter">%1$d/%2$d</string>
+    <string name="create_image_style_section_title">Gaya Gambar</string>
+    <string name="create_image_upload_label">Unggah gambar</string>
+    <string name="create_image_upload_placeholder">Ketuk Untuk Mengunggah</string>
+    <string name="create_image_generate_button">Buat</string>
+    <string name="create_image_error_empty_prompt">Silakan masukkan prompt</string>
+
+    <!-- Ad Modal -->
+    <string name="ad_modal_title">Buka Kreasi Anda</string>
+    <string name="ad_modal_title_image">Buka Kreasi Anda</string>
+    <string name="ad_modal_title_video">Buka Kreasi Anda</string>
+    <string name="ad_modal_description">Bersiaplah untuk melepaskan ide menakjubkan Anda! Tonton iklan ini untuk memulai, atau pertimbangkan untuk meningkatkan ke Premium untuk kreativitas tanpa batas dan bebas iklan.</string>
+    <string name="ad_modal_unlock_now">Buka Sekarang</string>
+    <string name="ad_modal_watch_ads">Tonton Iklan (%1$d/%2$d)</string>
+    <string name="ad_modal_remove_ads">Buka Dengan Premium</string>
+    <string name="ad_modal_pro_badge">PRO</string>
+
+    <string name="daily_limit_description">Tingkatkan ke Premium untuk pembuatan gambar dan video tanpa batas, atau kembali lagi besok untuk lebih banyak kredit gratis.</string>
+    <string name="daily_limit_title">Anda telah mencapai batas gratis harian Anda.</string>
+
+    <!-- Accessibility -->
+    <string name="content_description_back">Kembali</string>
+    <string name="content_description_selected">Dipilih</string>
+    <string name="content_description_upload">Unggah</string>
+    <string name="content_description_remove_image">Hapus gambar</string>
+    <string name="content_description_preview">Pratinjau</string>
+
+    <!-- Library -->
+    <string name="library_all_photos">Semua Foto</string>
+    <string name="library_album">Album</string>
+    <string name="library_camera">Kamera</string>
+    <string name="library_confirm">Konfirmasi (%1$d)</string>
+    <string name="library_confirm_with_limit">Konfirmasi (%1$d/%2$d)</string>
+    <string name="library_max_limit_toast">Maksimal %1$d gambar diperbolehkan</string>
+    <string name="library_select_required_toast">Silakan pilih %1$d gambar</string>
+    <string name="library_back">Kembali</string>
+    <string name="library_select_folder">Pilih folder</string>
+    <string name="library_selected">Dipilih</string>
+    <string name="library_close">Tutup</string>
+    <string name="library_camera_permission_required">Izin kamera diperlukan untuk mengambil foto</string>
+    <string name="library_empty_pic_message">Perpustakaan ini tidak memiliki gambar!</string>
+
+
+    <!--  Generation  -->
+    <string name="generation_title_masking_layout">Penutupan &amp; Tata Letak…</string>
+    <string name="generation_subtitle_masking_layout">Mengelola pemisahan subjek dan pengaturan adegan untuk Anda</string>
+    <string name="generation_title_background_cleanup">Pembersihan Latar Belakang…</string>
+    <string name="generation_subtitle_background_cleanup">Menghapus latar belakang dan menghaluskan tepi, sebentar lagi semuanya akan selesai!</string>
+    <string name="generation_title_denoise_texture">Penghilangan Noise &amp; Tahap Tekstur</string>
+    <string name="generation_subtitle_denoise_texture">Meminimalkan noise sambil menambahkan detail halus, semuanya tentang penyempurnaan yang presisi</string>
+    <string name="generation_title_lighting_color">Tahap Pencahayaan &amp; Warna…</string>
+    <string name="generation_subtitle_lighting_color">Menyesuaikan pencahayaan dan menyempurnakan nada dapat menciptakan tampilan yang halus untuk hasil Anda</string>
+    <string name="generation_title_final_polish">Sentuhan Akhir…</string>
+    <string name="generation_subtitle_final_polish">Menyelesaikan sentuhan terakhir, hampir siap untuk Anda tinjau</string>
+
+    <!--  Loading  -->
+    <string name="loading_prompt_title">Sentuhan Akhir…</string>
+    <string name="loading_prompt_description">Menyempurnakan detail terakhir — hampir siap untuk Anda lihat.</string>
+    <string name="loading_speedup">Percepat 50%% lebih cepat?</string>
+    <string name="loading_thumbnail_title">Membuat Thumbnail Anda</string>
+    <string name="loading_thumbnail_description">Membuat visual yang sesuai dengan suasana lagu Anda</string>
+    <string name="loading_song_title">Lagu Anda sedang terbentuk</string>
+    <string name="loading_song_description">Mulai sekarang dan hidupkan melodi Anda.</string>
+
+    <!-- Home Screen -->
+    <string name="home_settings">Pengaturan</string>
+    <string name="home_tab_home">Beranda</string>
+    <string name="home_tab_create_image">Studio Gambar</string>
+    <string name="home_tab_create_video">Studio Video</string>
+
+    <!-- Category Section -->
+    <string name="category_more">Lainnya</string>
+    <string name="badge_hot">HOT</string>
+    <string name="badge_trending">Trending</string>
+
+    <!-- Feature Cards -->
+    <string name="feature_text_to_image">Teks ke Gambar\nBuat</string>
+    <string name="feature_image_to_image">Gambar ke Gambar\nBuat</string>
+    <string name="feature_image_to_video">Buat Gambar ke Video</string>
+
+    <!-- Category Detail Screen -->
+    <string name="detail_back">Kembali</string>
+    <string name="detail_error_load_items">Gagal memuat item</string>
+
+
+
+    <!--  Setting  -->
+    <string name="setting_card_pro">Anda menggunakan Paket Pro</string>
+    <string name="pro_plan">Paket Pro</string>
+    <string name="setting_card_free">Buka Seniman Dalam Diri Anda</string>
+    <string name="go_pro">Gunakan Pro</string>
+    <string name="privacy_policy">Kebijakan Privasi</string>
+    <string name="languages">Bahasa</string>
+    <string name="term_of_service">Ketentuan Layanan</string>
+    <string name="cancel_subscription">Batalkan Langganan</string>
+
+    <!--  BottomSheet  -->
+    <string name="bottomsheet_network_error_title">Tidak Ada Koneksi Internet</string>
+    <string name="bottomsheet_network_error_content">Coba lagi atau kembali ke Beranda untuk menemukan lebih banyak pilihan premium.</string>
+    <string name="bottomsheet_generate_fail_title">Terjadi Kesalahan</string>
+    <string name="bottomsheet_generate_fail_content">Kami tidak dapat membuat gambar Anda kali ini, tapi jangan khawatir—ini biasanya diperbaiki dengan cepat. Coba lagi sebentar lagi!</string>
+    <string name="bottomsheet_request_download_title">Izinkan Izin Unduh</string>
+    <string name="bottomsheet_request_download_content">Izin unduh diperlukan untuk mengekspor, menyimpan, dan menyimpan gambar dan video Anda.</string>
+    <string name="bottomsheet_result_error_title">Hasil Anda Aman!</string>
+    <string name="bottomsheet_result_error_content">Media Anda siap, tetapi ada masalah konektivitas. Sambungkan kembali untuk melihatnya.</string>
+
+    <!--  Action  -->
+    <string name="try_again">Coba lagi</string>
+    <string name="go_back">Kembali</string>
+    <string name="try_another_one">Coba Yang Lain</string>
+    <string name="download">Unduh</string>
+    <string name="retry">Coba Lagi</string>
+
+    <!--  Result  -->
+    <string name="result_title">Hasil</string>
+    <string name="result_report">Laporkan</string>
+    <!--  Permission  -->
+    <string name="permission_gallery_title">Izin Diperlukan</string>
+    <string name="permission_gallery_settings_message">Silakan aktifkan akses foto di Pengaturan untuk menggunakan fitur ini.</string>
+    <string name="permission_open_settings">Buka Pengaturan</string>
+    <string name="permission_cancel">Batal</string>
+    <string name="permission_need_photos_title">Berikan Izin Akses Foto</string>
+    <string name="permission_need_photos_description">Harap berikan izin untuk mengakses foto Anda untuk melanjutkan.</string>
+    <string name="permission_allow_accept">Izinkan Akses</string>
+    <string name="permission_reject">Tolak</string>
+
+    <string name="fake_loading_text">Foto Anda sedang diproses...</string>
+
+    <!--  Toast  -->
+    <string name="toast_download_success">Disimpan ke perangkat Anda</string>
+    <string name="toast_download_fail">Unduhan gagal. Silakan coba lagi</string>
+    <string name="load_ads_failure">Ada kesalahan. Silakan coba lagi</string>
+    <string name="back_to_style">Kembali ke gaya</string>
+    <string name="pro">Pro</string>
+    <string name="top_title_home">Nama Aplikasi</string>
+    <string name="top_title_image">Studio Gambar</string>
+    <string name="top_title_video">Studio Video</string>
+    <string name="back_to_home">Coba Yang Lain</string>
+    <string name="txt_back_to_home">Kembali ke Beranda</string>
+    <string name="setting">Pengaturan</string>
+    <string name="get_pro_now">Paket Pro</string>
+    <string name="you_a_pro">Anda menggunakan Paket Pro</string>
+    <string name="get_pro_now_content">Tingkatkan ke Pro untuk Fitur Premium Eksklusif</string>
+    <string name="you_a_pro_content">Anda sekarang memiliki akses ke semua fitur premium.</string>
+    <string name="settings">PENGATURAN</string>
+    <string name="subscription">LANGGANAN</string>
+    <string name="try_now">Coba Sekarang</string>
+
+    <string name="i2i_tittle">Gambar ke Gambar</string>
+    <string name="i2i_sub_tittle">Ubah foto apa pun menjadi gaya yang benar-benar baru.</string>
+    <string name="t2i_tittle">Teks ke Gambar</string>
+    <string name="t2i_sub_tittle">Ubah kata-kata Anda menjadi visual menakjubkan dalam hitungan detik.</string>
+    <string name="i2v_tittle">Gambar ke Video</string>
+    <string name="i2v_sub_tittle">Hidupkan gambar Anda dengan gerakan halus.</string>
+
+    <!-- Rating -->
+    <string name="str_rate_rate_app_title">Apakah Anda menyukai aplikasi ini?</string>
+    <string name="str_rate_rate_description">Silakan beri kami penilaian untuk meningkatkan pengalaman Anda. Terima kasih.</string>
+    <string name="str_rate_content_rate_1_star">Kami akan menghargai masukan Anda</string>
+    <string name="str_rate_content_rate_2_star">Kami akan meningkatkan pengalaman Anda</string>
+    <string name="str_rate_content_rate_3_star">Kami berkomitmen untuk membuatnya menjadi lebih baik.</string>
+    <string name="str_rate_content_rate_4_star">Kami senang Anda menikmati penggunaan aplikasi kami</string>
+    <string name="str_rate_content_rate_5_star">Kami sangat senang mendengar bahwa Anda menyukai aplikasi kami.</string>
+    <string name="rating_the_best_we_can_get">Yang terbaik yang bisa kami dapatkan :)</string>
+    <string name="str_rate_rate_us">NILAI</string>
+    <string name="str_rate_rate_on_google_play">NILAI</string>
+    <string name="str_rate_content_tag_rating">Crash &amp; Bugs, Pengalaman, Kualitas, Antarmuka</string>
+    <string name="str_rate_crashes_bugs">Crash &amp; Bugs</string>
+    <string name="str_rate_others">Lainnya</string>
+    <string name="str_rate_suggestion">Saran</string>
+    <string name="str_rate_oh_no">Oh, tidak!</string>
+    <string name="str_rate_thank_you">Terima kasih!</string>
+    <string name="str_rate_love_you_so_much">Kami sangat menghargai dukungan Anda!</string>
+    <string name="str_rate_rating_description_default">Silakan beri kami penilaian untuk meningkatkan pengalaman Anda. Terima kasih.</string>
+    <string name="str_rate_rating_description_high">Kami sangat senang mendengar bahwa Anda menyukai aplikasi kami.</string>
+    <string name="str_rate_rating_description_low">Kami akan menghargai masukan Anda</string>
+    <string name="str_rate_feedback_title">Kirimkan masukan kepada kami!</string>
+    <string name="str_rate_feedback_description">Menemukan bug? Punya saran? Isi formulir di bawah ini dan kami akan melihatnya!</string>
+    <string name="str_rate_feedback_content_hint">Masukkan masukan Anda di sini! (min %1$d karakter)</string>
+    <string name="str_rate_feedback_content_require">Masukan Anda harus berisi setidaknya %1$d karakter</string>
+    <string name="str_rate_upload_photos">Unggah foto</string>
+    <string name="str_rate_submit">NILAI</string>
+    <string name="ratinglow_title">Kirimkan masukan kepada kami!</string>
+    <string name="ratinglow_description">Menemukan bug? Punya saran? Isi formulir di bawah ini dan kami akan melihatnya!</string>
+    <string name="ratinglow_placeholder">Masukkan masukan Anda di sini! (min 6 karakter)</string>
+    <string name="ratinglow_rate_bt">NILAI</string>
+    <string name="ratinglow_upload_bt">Unggah foto</string>
+
+
+    <string name="reason_chip_1">Crash &amp; Bugs</string>
+    <string name="reason_chip_2">Pengalaman</string>
+    <string name="reason_chip_3">Kualitas</string>
+    <string name="reason_chip_4">Antarmuka</string>
+
+    <!--  Report  -->
+    <string name="report_content_title">Laporkan gambar/video</string>
+    <string name="report_reason_inaccurate_result">Hasil tidak akurat</string>
+    <string name="report_reason_wrong_style">Gaya yang salah</string>
+    <string name="report_reason_low_quality">Kualitas rendah</string>
+    <string name="report_reason_offensive_content">Konten menyinggung atau tidak pantas</string>
+    <string name="report_reason_copyright_issue">Masalah hak cipta atau kemiripan</string>
+    <string name="report_reason_other">Lainnya</string>
+    <string name="report_content_placeholder">Masukkan masukan Anda di sini! (min. 6 karakter)</string>
+    <string name="send_report">Kirim laporan</string>
+    <string name="toast_report_sent_success">Laporan berhasil dikirim</string>
+    <string name="toast_report_send_failed">Gagal mengirim laporan. Silakan coba lagi</string>
+
+    <!-- Uninstall and Reason Screens translated automatically -->
+    <string name="uninstall_title">Kami sedih melihat Anda pergi</string>
+    <string name="uninstall_description">Bisakah Anda membagikan apa yang salah agar kami dapat memperbaikinya?</string>
+    <string name="uninstall_description_reload_bt">Aplikasi tidak berfungsi</string>
+    <string name="uninstall_description_access_bt">Tidak Bisa Mengakses</string>
+    <string name="uninstall_description_try_againt_bt">Tidak Bisa Menghasilkan Foto</string>
+    <string name="uninstall_title_reload_bt">Muat Ulang</string>
+    <string name="uninstall_title_access_bt">Akses</string>
+    <string name="uninstall_title_try_again_bt">Coba Lagi</string>
+    <string name="uninstall_title_don_uninstall_bt">Jangan copot dulu</string>
+    <string name="uninstall_title_uninstall_bt">Tetap ingin mencopot</string>
+    <string name="uninstall_bt">Copot pemasangan</string>
+    <string name="reason_screen_title">Mengapa Anda mencopot pemasangan?</string>
+    <string name="reason_music_results_not_good">Hasil foto kurang bagus</string>
+    <string name="reason_generation_not_as_expected">Aplikasi tidak menghasilkan seperti yang saya inginkan</string>
+    <string name="reason_generation_too_slow">Terlalu lambat atau butuh waktu lama</string>
+    <string name="reason_too_many_ads">Terlalu banyak iklan</string>
+    <string name="reason_hard_to_use">Sulit digunakan / membingungkan</string>
+    <string name="reason_not_enough_free_features">Fitur gratis tidak cukup</string>
+    <string name="reason_found_better_app">Menemukan aplikasi yang lebih baik</string>
+    <string name="reason_other">Alasan lain</string>
+    <string name="thank_u_title">Anda adalah mitra yang hebat</string>
+    <string name="thank_u_description">Umpan balik Anda yang mendorong kami untuk membuat aplikasi menjadi lebih baik</string>
+    <string name="dialog_cancel">Batal</string>
+    <string name="shortcut_uninstall">Copot</string>
+    <string name="shortcut_create_image">Buat Gambar</string>
+
+    <!-- Question Screens translated automatically -->
+    <string name="question_title">Gaya mana yang sesuai dengan visi Anda?</string>
+    <string name="question_1">Gaya Glow Up</string>
+    <string name="question_2">Ubah Gaya Rambut</string>
+    <string name="question_3">Bayi Masa Depan</string>
+    <string name="question_4">Ubah Pakaian</string>
+    <string name="prepare_title">Mempersonalisasi studio AI Anda…</string>
+    <string name="prepare_sub_title">Membangun lingkungan kreatif pribadi Anda.</string>
+    <string name="uninstall_library_access_granted">Akses perpustakaan sudah diberikan</string>
+    <!-- Welcome Header -->
+    <string name="welcome_header_create">Buat</string>
+    <string name="welcome_header_magic">Keajaiban dengan AI</string>
+</resources>

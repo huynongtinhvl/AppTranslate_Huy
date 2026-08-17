@@ -1,0 +1,87 @@
+{
+  "image": {
+    "link": "https://static.apero.vn/content/uploads/paywall_bg_885_riel_ab8c5b8df6.webp"
+  },
+  "background_overlay": "background_overlay1",
+  "background_color": "background_color1",
+  "benefit_title": {
+    "benefit_title_content": "Create Without Limits",
+    "benefit_title_color": "text_secondary_light",
+    "benefit_title_font": "text_font1"
+  },
+  "benefit": {
+    "benefit_content": [
+      "Unlimited AI Creations",
+      "Cinematic 4K Quality Output",
+      "Lightning Fast AI Rendering"
+    ],
+    "benefit_color": "text_secondary_light",
+    "benefit_font": "text_font1"
+  },
+  "selected_package": {
+    "selected_package_object_color": "gradiant"
+  },
+  "discount_badge": {
+    "discount_badge_color": "text_primary_dark",
+    "discount_badge_font": "text_font1"
+  },
+  "packages": {
+    "weekly": {
+      "weekly_id": "vip.sorapix.weekly",
+      "weekly_trial_id": "",
+      "weekly_title_color": "text_primary_light",
+      "weekly_title_font": "text_font1",
+      "weekly_subtitle_content": "",
+      "weekly_subtitle_color": "text_primary_light",
+      "weekly_subtitle_font": "text_font1",
+      "weekly_discount": 0
+    },
+    "monthly": {
+      "monthly_id": "vip.sorapix.monthly",
+      "monthly_trial_id": "",
+      "monthly_title_color": "text_primary_light",
+      "monthly_title_font": "text_font1",
+      "monthly_subtitle_content": "",
+      "monthly_subtitle_color": "text_primary_light",
+      "monthly_subtitle_font": "text_font1",
+      "monthly_discount": 0
+    },
+    "yearly": {
+      "yearly_id": "vip.sorapix.yearly",
+      "yearly_trial_id": "",
+      "yearly_title_color": "text_primary_light",
+      "yearly_title_font": "text_font1",
+      "yearly_subtitle_content": "",
+      "yearly_subtitle_color": "text_primary_light",
+      "yearly_subtitle_font": "text_font1",
+      "yearly_discount": 33
+    }
+  },
+  "continue_button": {
+    "continue_button_content": "Subscribe Now",
+    "continue_button_color": "text_primary_dark",
+    "continue_button_object_color": "gradiant"
+  },
+  "continue_with_ad": {
+    "enable_continue_with_ad": true,
+    "continue_with_ad_color": "text_primary_light",
+    "continue_with_ad_font": "text_font1"
+  },
+  "cancel_anytime": {
+    "cancel_anytime_color": "text_primary_light",
+    "cancel_anytime_font": "text_font1"
+  },
+  "terms_of_service": {
+    "terms_of_service_color": "text_primary_light",
+    "terms_of_service_font": "text_font1"
+  },
+  "privacy_policy": {
+    "privacy_policy_color": "text_primary_light",
+    "privacy_policy_font": "text_font1"
+  },
+  "exit_button": {
+    "enable_exit_button": true,
+    "exit_button_object_color": "primary",
+    "exit_button_delay": 5
+  }
+}

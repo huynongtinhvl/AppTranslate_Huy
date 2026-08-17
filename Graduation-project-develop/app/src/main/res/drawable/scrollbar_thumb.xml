@@ -1,0 +1,5 @@
+<!-- res/drawable/scrollbar_thumb.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#6D9DFF"/>
+    <corners android:radius="4dp"/>
+</shape>

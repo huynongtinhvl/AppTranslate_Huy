@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Sorapix: AI Photo Editor</string>
+    <string name="fcm_notification_channel" translatable="false">FCMChannelId</string>
+    <string name="fcm_notification_name" translatable="false">FCMChannelName</string>
+    <string name="exit_notification_channel_id" translatable="false">exit_channel</string>
+    <string name="exit_notification_channel_name" translatable="false">Exit Notification</string>
+    <string name="title_ad_layout_native" translatable="false">Ad</string>
+
+    <!-- FB token -->
+
+    <!--  Language  -->
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_french" translatable="false">Français</string>
+    <string name="language_marathi" translatable="false">मराठी (India)</string>
+    <string name="language_spanish" translatable="false">Español</string>
+    <string name="language_chinese" translatable="false">Chinese</string>
+    <string name="language_portuguese_pt" translatable="false">Português (Portugal)</string>
+    <string name="language_russian" translatable="false">Русский</string>
+    <string name="language_indonesian" translatable="false">Indonesian</string>
+    <string name="language_filipino" translatable="false">Philippines</string>
+    <string name="language_bengali" translatable="false">বাংলা</string>
+    <string name="language_portuguese_br" translatable="false">Português (Brazil)</string>
+    <string name="language_afrikaans" translatable="false">Afrikaans</string>
+    <string name="language_german" translatable="false">Deutsch</string>
+    <string name="language_english_ca" translatable="false">Canada</string>
+    <string name="language_english_gb" translatable="false">English</string>
+    <string name="language_korean" translatable="false">Korean</string>
+    <string name="language_dutch" translatable="false">Dutch</string>
+    <string name="language_title">Kies taal</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_splash_loading">Bezig met laden...</string>
+    <string name="home_empty_state_message">Er is een probleem opgetreden bij het laden van de inhoud. Probeer het opnieuw.</string>
+    <string name="home_empty_state_button">Opnieuw proberen</string>
+    <string name="prepare_loading_title">Jouw ervaring wordt voorbereid…</string>
+    <string name="onboarding_next">Volgende</string>
+    <string name="onboarding_get_started">Aan de slag</string>
+
+
+    <!-- Create Image -->
+    <string name="create_image_title_text_to_image">Tekst naar afbeelding</string>
+    <string name="create_image_title_image_to_video">Afbeelding naar video</string>
+    <string name="create_image_title_image_to_image">Afbeelding naar afbeelding</string>
+    <string name="create_image_prompt_label">What do you want to create?</string>
+    <string name="create_image_prompt_placeholder">Wat heb je in gedachten?</string>
+    <string name="create_image_prompt_counter">%1$d/%2$d</string>
+    <string name="create_image_style_section_title">Afbeeldingsstijl</string>
+    <string name="create_image_upload_label">Upload afbeelding</string>
+    <string name="create_image_upload_placeholder">Tik om te uploaden</string>
+    <string name="create_image_generate_button">Genereren</string>
+    <string name="create_image_error_empty_prompt">Voer een prompt in</string>
+
+    <!-- Ad Modal -->
+    <string name="ad_modal_title">Ontgrendel Je Creatie</string>
+    <string name="ad_modal_title_image">Ontgrendel Je Creatie</string>
+    <string name="ad_modal_title_video">Ontgrendel Je Creatie</string>
+    <string name="ad_modal_description">Maak je klaar om je geweldige idee los te laten! Bekijk deze advertenties om te beginnen, of overweeg te upgraden naar Premium voor onbeperkte, advertentievrije creativiteit.</string>
+    <string name="ad_modal_unlock_now">Nu ontgrendelen</string>
+    <string name="ad_modal_watch_ads">Bekijk advertenties (%1$d/%2$d)</string>
+    <string name="ad_modal_remove_ads">Ontgrendel met Premium</string>
+    <string name="ad_modal_pro_badge">PRO</string>
+
+    <string name="daily_limit_description">Upgrade naar Premium voor onbeperkte afbeelding- en videocreaties, of kom morgen terug voor meer gratis credits.</string>
+    <string name="daily_limit_title">Je hebt je dagelijkse gratis limiet bereikt.</string>
+
+    <!-- Accessibility -->
+    <string name="content_description_back">Terug</string>
+    <string name="content_description_selected">Geselecteerd</string>
+    <string name="content_description_upload">Uploaden</string>
+    <string name="content_description_remove_image">Afbeelding verwijderen</string>
+    <string name="content_description_preview">Voorbeeld</string>
+
+    <!-- Library -->
+    <string name="library_all_photos">Alle foto\'s</string>
+    <string name="library_album">Album</string>
+    <string name="library_camera">Camera</string>
+    <string name="library_confirm">Bevestigen (%1$d)</string>
+    <string name="library_confirm_with_limit">Bevestigen (%1$d/%2$d)</string>
+    <string name="library_max_limit_toast">Maximaal %1$d afbeeldingen toegestaan</string>
+    <string name="library_select_required_toast">Selecteer %1$d afbeeldingen</string>
+    <string name="library_back">Terug</string>
+    <string name="library_select_folder">Selecteer map</string>
+    <string name="library_selected">Geselecteerd</string>
+    <string name="library_close">Sluiten</string>
+    <string name="library_camera_permission_required">Cameratoestemming is vereist om foto\'s te maken</string>
+    <string name="library_empty_pic_message">Deze bibliotheek bevat geen afbeeldingen!</string>
+
+
+    <!--  Generation  -->
+    <string name="generation_title_masking_layout">Maskeren &amp; layout…</string>
+    <string name="generation_subtitle_masking_layout">Het scheiden van onderwerpen en het opzetten van de scène voor je beheren</string>
+    <string name="generation_title_background_cleanup">Achtergrond opschonen…</string>
+    <string name="generation_subtitle_background_cleanup">De achtergrond wordt verwijderd en de randen worden gladgestreken, even geduld, het komt allemaal samen!</string>
+    <string name="generation_title_denoise_texture">Ruis verwijderen &amp; textuur</string>
+    <string name="generation_subtitle_denoise_texture">Ruis minimaliseren en zachte details toevoegen, alles draait om verfijning met precisie</string>
+    <string name="generation_title_lighting_color">Belichting &amp; kleur…</string>
+    <string name="generation_subtitle_lighting_color">Het aanpassen van de belichting en het fijnafstemmen van de tonen kan een gepolijste uitstraling voor je resultaat creëren</string>
+    <string name="generation_title_final_polish">Laatste afwerking…</string>
+    <string name="generation_subtitle_final_polish">De laatste details worden afgerond, we zijn bijna klaar voor je beoordeling</string>
+
+    <!--  Loading  -->
+    <string name="loading_prompt_title">Laatste afwerking…</string>
+    <string name="loading_prompt_description">De laatste details afstemmen — bijna klaar om te zien.</string>
+    <string name="loading_speedup">50%% sneller versnellen?</string>
+    <string name="loading_thumbnail_title">Jouw thumbnail genereren</string>
+    <string name="loading_thumbnail_description">Beelden maken die passen bij de stemming van jouw nummer</string>
+    <string name="loading_song_title">Jouw nummer krijgt vorm</string>
+    <string name="loading_song_description">Begin nu en breng jouw melodie tot leven.</string>
+
+    <!-- Home Screen -->
+    <string name="home_settings">Instellingen</string>
+    <string name="home_tab_home">Home</string>
+    <string name="home_tab_create_image">Afbeelding studio</string>
+    <string name="home_tab_create_video">Video studio</string>
+
+    <!-- Category Section -->
+    <string name="category_more">Meer</string>
+    <string name="badge_hot">HOT</string>
+    <string name="badge_trending">Trending</string>
+
+    <!-- Feature Cards -->
+    <string name="feature_text_to_image">Tekst naar afbeelding\nGenereren</string>
+    <string name="feature_image_to_image">Afbeelding naar afbeelding\nGenereren</string>
+    <string name="feature_image_to_video">Afbeelding naar video genereren</string>
+
+    <!-- Category Detail Screen -->
+    <string name="detail_back">Terug</string>
+    <string name="detail_error_load_items">Kan items niet laden</string>
+
+
+
+    <!--  Setting  -->
+    <string name="setting_card_pro">Je gebruikt het Pro-abonnement</string>
+    <string name="pro_plan">Pro-abonnement</string>
+    <string name="setting_card_free">Ontgrendel jouw innerlijke artiest</string>
+    <string name="go_pro">Word Pro</string>
+    <string name="privacy_policy">Privacybeleid</string>
+    <string name="languages">Talen</string>
+    <string name="term_of_service">Servicevoorwaarden</string>
+    <string name="cancel_subscription">Abonnement annuleren</string>
+
+    <!--  BottomSheet  -->
+    <string name="bottomsheet_network_error_title">Geen Internetverbinding</string>
+    <string name="bottomsheet_network_error_content">Probeer opnieuw of ga terug naar Home om meer premium keuzes te ontdekken.</string>
+    <string name="bottomsheet_generate_fail_title">Er is een Fout Opgetreden</string>
+    <string name="bottomsheet_generate_fail_content">We konden je afbeelding deze keer niet genereren, maar maak je geen zorgen—dit wordt meestal snel opgelost. Probeer het binnenkort opnieuw!</string>
+    <string name="bottomsheet_request_download_title">Downloadtoestemming toestaan</string>
+    <string name="bottomsheet_request_download_content">Downloadtoestemming is vereist om jouw afbeeldingen en video\'s te exporteren, opslaan en bewaren.</string>
+    <string name="bottomsheet_result_error_title">Jouw resultaat is veilig!</string>
+    <string name="bottomsheet_result_error_content">Je media is klaar, maar er is een verbindingsprobleem. Maak opnieuw verbinding om het te bekijken.</string>
+
+    <!--  Action  -->
+    <string name="try_again">Probeer opnieuw</string>
+    <string name="go_back">Terug</string>
+    <string name="try_another_one">Probeer een andere</string>
+    <string name="download">Downloaden</string>
+    <string name="retry">Opnieuw proberen</string>
+
+    <!--  Result  -->
+    <string name="result_title">Resultaat</string>
+    <string name="result_report">Rapporteren</string>
+    <!--  Permission  -->
+    <string name="permission_gallery_title">Toestemming vereist</string>
+    <string name="permission_gallery_settings_message">Schakel fototoegang in Instellingen in om deze functie te gebruiken.</string>
+    <string name="permission_open_settings">Open Instellingen</string>
+    <string name="permission_cancel">Annuleren</string>
+    <string name="permission_need_photos_title">Toestemming voor Toegang tot Foto\'s verlenen</string>
+    <string name="permission_need_photos_description">Verleen toegang tot je foto\'s om door te gaan.</string>
+    <string name="permission_allow_accept">Toegang toestaan</string>
+    <string name="permission_reject">Weigeren</string>
+
+    <string name="fake_loading_text">Jouw foto wordt verwerkt...</string>
+
+    <!--  Toast  -->
+    <string name="toast_download_success">Opgeslagen op jouw apparaat</string>
+    <string name="toast_download_fail">Download mislukt. Probeer het opnieuw</string>
+    <string name="load_ads_failure">Er is een fout opgetreden. Probeer het opnieuw</string>
+    <string name="back_to_style">Terug naar stijlen</string>
+    <string name="pro">Pro</string>
+    <string name="top_title_home">App-naam</string>
+    <string name="top_title_image">Afbeelding studio</string>
+    <string name="top_title_video">Video studio</string>
+    <string name="back_to_home">Probeer een andere</string>
+    <string name="txt_back_to_home">Terug naar Home</string>
+    <string name="setting">Instelling</string>
+    <string name="get_pro_now">Pro-abonnement</string>
+    <string name="you_a_pro">Je gebruikt het Pro-abonnement</string>
+    <string name="get_pro_now_content">Upgrade naar Pro voor exclusieve Premium-functies</string>
+    <string name="you_a_pro_content">Je hebt nu toegang tot alle premiumfuncties.</string>
+    <string name="settings">INSTELLINGEN</string>
+    <string name="subscription">ABONNEMENT</string>
+    <string name="try_now">Nu proberen</string>
+
+    <string name="i2i_tittle">Afbeelding naar Afbeelding</string>
+    <string name="i2i_sub_tittle">Transformeer elke foto naar een compleet nieuwe stijl.</string>
+    <string name="t2i_tittle">Tekst naar Afbeelding</string>
+    <string name="t2i_sub_tittle">Verander uw woorden in seconden in verbluffende beelden.</string>
+    <string name="i2v_tittle">Afbeelding naar Video</string>
+    <string name="i2v_sub_tittle">Breng uw afbeeldingen tot leven met vloeiende bewegingen.</string>
+
+    <!-- Rating -->
+    <string name="str_rate_rate_app_title">Vind je de app leuk?</string>
+    <string name="str_rate_rate_description">Beoordeel ons om je ervaring te verbeteren. Dank je wel.</string>
+    <string name="str_rate_content_rate_1_star">We waarderen je feedback</string>
+    <string name="str_rate_content_rate_2_star">We zullen je ervaring verbeteren</string>
+    <string name="str_rate_content_rate_3_star">We zetten ons ervoor in om het nog beter te maken.</string>
+    <string name="str_rate_content_rate_4_star">We zijn blij dat je onze app graag gebruikt</string>
+    <string name="str_rate_content_rate_5_star">We zijn ontzettend blij om te horen dat je onze app geweldig vindt.</string>
+    <string name="rating_the_best_we_can_get">Het beste wat we kunnen krijgen :)</string>
+    <string name="str_rate_rate_us">BEOORDELEN</string>
+    <string name="str_rate_rate_on_google_play">BEOORDELEN</string>
+    <string name="str_rate_content_tag_rating">Crashes &amp; bugs, Ervaring, Kwaliteit, Interface</string>
+    <string name="str_rate_crashes_bugs">Crashes &amp; bugs</string>
+    <string name="str_rate_others">Overig</string>
+    <string name="str_rate_suggestion">Suggestie</string>
+    <string name="str_rate_oh_no">Oh nee!</string>
+    <string name="str_rate_thank_you">Dank je wel!</string>
+    <string name="str_rate_love_you_so_much">We waarderen je steun enorm!</string>
+    <string name="str_rate_rating_description_default">Beoordeel ons om je ervaring te verbeteren. Dank je wel.</string>
+    <string name="str_rate_rating_description_high">We zijn ontzettend blij om te horen dat je onze app geweldig vindt.</string>
+    <string name="str_rate_rating_description_low">We waarderen je feedback</string>
+    <string name="str_rate_feedback_title">Stuur ons je feedback!</string>
+    <string name="str_rate_feedback_description">Een bug gevonden? Heb je een suggestie? Vul het formulier hieronder in en we kijken ernaar!</string>
+    <string name="str_rate_feedback_content_hint">Voer hier je feedback in! (min. %1$d tekens)</string>
+    <string name="str_rate_feedback_content_require">Je feedback moet minstens %1$d tekens bevatten</string>
+    <string name="str_rate_upload_photos">Foto\'s uploaden</string>
+    <string name="str_rate_submit">BEOORDELEN</string>
+    <string name="ratinglow_title">Stuur ons je feedback!</string>
+    <string name="ratinglow_description">Een bug gevonden? Heb je een suggestie? Vul het formulier hieronder in en we kijken ernaar!</string>
+    <string name="ratinglow_placeholder">Voer hier je feedback in! (min. 6 tekens)</string>
+    <string name="ratinglow_rate_bt">BEOORDELEN</string>
+    <string name="ratinglow_upload_bt">Foto\'s uploaden</string>
+
+
+    <string name="reason_chip_1">Crashes &amp; bugs</string>
+    <string name="reason_chip_2">Ervaring</string>
+    <string name="reason_chip_3">Kwaliteit</string>
+    <string name="reason_chip_4">Interface</string>
+
+    <!--  Report  -->
+    <string name="report_content_title">Afbeelding/video melden</string>
+    <string name="report_reason_inaccurate_result">Onnauwkeurig resultaat</string>
+    <string name="report_reason_wrong_style">Verkeerde stijl</string>
+    <string name="report_reason_low_quality">Lage kwaliteit</string>
+    <string name="report_reason_offensive_content">Aanstootgevende of ongepaste inhoud</string>
+    <string name="report_reason_copyright_issue">Probleem met auteursrecht of gelijkenis</string>
+    <string name="report_reason_other">Overig</string>
+    <string name="report_content_placeholder">Voer hier je feedback in! (min. 6 tekens)</string>
+    <string name="send_report">Melding verzenden</string>
+    <string name="toast_report_sent_success">Melding succesvol verzonden</string>
+    <string name="toast_report_send_failed">Verzenden van melding mislukt. Probeer het opnieuw</string>
+
+    <!-- Uninstall and Reason Screens translated automatically -->
+    <string name="uninstall_title">Het spijt ons je te zien gaan</string>
+    <string name="uninstall_description">Kun je delen wat er mis is gegaan zodat we kunnen verbeteren?</string>
+    <string name="uninstall_description_reload_bt">De app werkte niet</string>
+    <string name="uninstall_description_access_bt">Kan geen toegang krijgen</string>
+    <string name="uninstall_description_try_againt_bt">Kan geen foto genereren</string>
+    <string name="uninstall_title_reload_bt">Opnieuw laden</string>
+    <string name="uninstall_title_access_bt">Toegang</string>
+    <string name="uninstall_title_try_again_bt">Probeer het opnieuw</string>
+    <string name="uninstall_title_don_uninstall_bt">Nog niet verwijderen</string>
+    <string name="uninstall_title_uninstall_bt">Wil nog steeds verwijderen</string>
+    <string name="uninstall_bt">Verwijderen</string>
+    <string name="reason_screen_title">Waarom verwijder je de app?</string>
+    <string name="reason_music_results_not_good">De fotoresultaten waren niet goed</string>
+    <string name="reason_generation_not_as_expected">De app genereerde niet wat ik wilde</string>
+    <string name="reason_generation_too_slow">Te langzaam of duurde te lang om te genereren</string>
+    <string name="reason_too_many_ads">Te veel advertenties</string>
+    <string name="reason_hard_to_use">Moeilijk te gebruiken / verwarrend</string>
+    <string name="reason_not_enough_free_features">Niet genoeg gratis functies</string>
+    <string name="reason_found_better_app">Een betere app gevonden</string>
+    <string name="reason_other">Andere redenen</string>
+    <string name="thank_u_title">Je bent een geweldige partner</string>
+    <string name="thank_u_description">Jouw feedback drijft ons om de app nog beter te maken</string>
+    <string name="dialog_cancel">Annuleren</string>
+    <string name="shortcut_uninstall">Verwijderen</string>
+    <string name="shortcut_create_image">Maak een afbeelding</string>
+
+    <!-- Question Screens translated automatically -->
+    <string name="question_title">Welke stijl past bij jouw visie?</string>
+    <string name="question_1">Glow Up-stijl</string>
+    <string name="question_2">Kapsel veranderen</string>
+    <string name="question_3">Toekomstige baby</string>
+    <string name="question_4">Outfit veranderen</string>
+    <string name="prepare_title">Je AI-studio personaliseren…</string>
+    <string name="prepare_sub_title">Jouw gepersonaliseerde creatieve omgeving opbouwen.</string>
+    <string name="uninstall_library_access_granted">Bibliotheektoegang al verleend</string>
+    <!-- Welcome Header -->
+    <string name="welcome_header_create">Maken</string>
+    <string name="welcome_header_magic">Magie met AI</string>
+</resources>

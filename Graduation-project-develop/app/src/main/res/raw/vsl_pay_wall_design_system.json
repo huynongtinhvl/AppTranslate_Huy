@@ -1,0 +1,31 @@
+{
+  "background_overlay": {
+    "background_overlay1": "#000000"
+  },
+  "background_color": {
+    "background_color1": "#000000"
+  },
+  "text_font": {
+    "text_font1": "svn-gilroy"
+  },
+  "text_color": {
+    "text_primary_light": "#888888",
+    "text_secondary_light": "#EFF0F3",
+    "text_disable_light": "#b0b1b2",
+    "text_primary_dark": "#060318",
+    "text_secondary_dark": "#DADADA",
+    "text_disable_dark": "#434343"
+  },
+  "object_color": {
+    "primary": "#AF0205",
+    "secondary": "#780000",
+    "gradiant": {
+      "gradiant_start_color": "#71F036",
+      "gradiant_end_color": "#71F036"
+    },
+    "new_gradiant": {
+      "new_gradiant_start_color": "#AF0205",
+      "new_gradiant_end_color": "#780000"
+    }
+  }
+}

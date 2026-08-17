@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1064311083470",
+    "project_id": "trung-graduation-pj",
+    "storage_bucket": "trung-graduation-pj.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1064311083470:android:9303d29878b248c3675b9f",
+        "android_client_info": {
+          "package_name": "com.example.translatorappproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk5b1KzfbCsFrvxf4RT0zTkG_dixhNbEQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

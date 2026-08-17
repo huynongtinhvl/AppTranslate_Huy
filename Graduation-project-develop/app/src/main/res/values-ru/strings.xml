@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Sorapix: AI Photo Editor</string>
+    <string name="fcm_notification_channel" translatable="false">FCMChannelId</string>
+    <string name="fcm_notification_name" translatable="false">FCMChannelName</string>
+    <string name="exit_notification_channel_id" translatable="false">exit_channel</string>
+    <string name="exit_notification_channel_name" translatable="false">Exit Notification</string>
+    <string name="title_ad_layout_native" translatable="false">Ad</string>
+
+    <!-- FB token -->
+
+    <!--  Language  -->
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_french" translatable="false">Français</string>
+    <string name="language_marathi" translatable="false">मराठी (India)</string>
+    <string name="language_spanish" translatable="false">Español</string>
+    <string name="language_chinese" translatable="false">Chinese</string>
+    <string name="language_portuguese_pt" translatable="false">Português (Portugal)</string>
+    <string name="language_russian" translatable="false">Русский</string>
+    <string name="language_indonesian" translatable="false">Indonesian</string>
+    <string name="language_filipino" translatable="false">Philippines</string>
+    <string name="language_bengali" translatable="false">বাংলা</string>
+    <string name="language_portuguese_br" translatable="false">Português (Brazil)</string>
+    <string name="language_afrikaans" translatable="false">Afrikaans</string>
+    <string name="language_german" translatable="false">Deutsch</string>
+    <string name="language_english_ca" translatable="false">Canada</string>
+    <string name="language_english_gb" translatable="false">English</string>
+    <string name="language_korean" translatable="false">Korean</string>
+    <string name="language_dutch" translatable="false">Dutch</string>
+    <string name="language_title">Выберите язык</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_splash_loading">Загрузка...</string>
+    <string name="home_empty_state_message">Произошла ошибка при загрузке контента. Пожалуйста, попробуйте ещё раз.</string>
+    <string name="home_empty_state_button">Попробовать снова</string>
+    <string name="prepare_loading_title">Подготовка вашего опыта…</string>
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_get_started">Начать</string>
+
+
+    <!-- Create Image -->
+    <string name="create_image_title_text_to_image">Текст в изображение</string>
+    <string name="create_image_title_image_to_video">Изображение в видео</string>
+    <string name="create_image_title_image_to_image">Изображение в изображение</string>
+    <string name="create_image_prompt_label">Запрос</string>
+    <string name="create_image_prompt_placeholder">Что у вас на уме?</string>
+    <string name="create_image_prompt_counter">%1$d/%2$d</string>
+    <string name="create_image_style_section_title">Стиль изображения</string>
+    <string name="create_image_upload_label">Загрузить изображение</string>
+    <string name="create_image_upload_placeholder">Нажмите для загрузки</string>
+    <string name="create_image_generate_button">Создать</string>
+    <string name="create_image_error_empty_prompt">Пожалуйста, введите запрос</string>
+
+    <!-- Ad Modal -->
+    <string name="ad_modal_title">Разблокируйте Вашу Работу</string>
+    <string name="ad_modal_title_image">Разблокируйте Вашу Работу</string>
+    <string name="ad_modal_title_video">Разблокируйте Вашу Работу</string>
+    <string name="ad_modal_description">Готовьтесь воплотить вашу потрясающую идею! Просмотрите эти объявления, чтобы начать, или рассмотрите переход на Premium для неограниченного творчества без рекламы.</string>
+    <string name="ad_modal_unlock_now">Разблокировать сейчас</string>
+    <string name="ad_modal_watch_ads">Смотреть рекламу (%1$d/%2$d)</string>
+    <string name="ad_modal_remove_ads">Разблокировать с Premium</string>
+    <string name="ad_modal_pro_badge">PRO</string>
+
+    <string name="daily_limit_description">Перейдите на Premium для неограниченного создания изображений и видео, или вернитесь завтра за дополнительными бесплатными кредитами.</string>
+    <string name="daily_limit_title">Вы достигли ежедневного бесплатного лимита.</string>
+
+    <!-- Accessibility -->
+    <string name="content_description_back">Назад</string>
+    <string name="content_description_selected">Выбрано</string>
+    <string name="content_description_upload">Загрузить</string>
+    <string name="content_description_remove_image">Удалить изображение</string>
+    <string name="content_description_preview">Предпросмотр</string>
+
+    <!-- Library -->
+    <string name="library_all_photos">Все фото</string>
+    <string name="library_album">Альбом</string>
+    <string name="library_camera">Камера</string>
+    <string name="library_confirm">Подтвердить (%1$d)</string>
+    <string name="library_confirm_with_limit">Подтвердить (%1$d/%2$d)</string>
+    <string name="library_max_limit_toast">Максимум %1$d изображений разрешено</string>
+    <string name="library_select_required_toast">Пожалуйста, выберите %1$d изображений</string>
+    <string name="library_back">Назад</string>
+    <string name="library_select_folder">Выбрать папку</string>
+    <string name="library_selected">Выбрано</string>
+    <string name="library_close">Закрыть</string>
+    <string name="library_camera_permission_required">Требуется разрешение камеры для съемки фотографий</string>
+    <string name="library_empty_pic_message">В этой библиотеке нет изображений!</string>
+
+
+    <!--  Generation  -->
+    <string name="generation_title_masking_layout">Маскирование &amp; компоновка…</string>
+    <string name="generation_subtitle_masking_layout">Разделяем объекты и настраиваем сцену для вас</string>
+    <string name="generation_title_background_cleanup">Очистка фона…</string>
+    <string name="generation_subtitle_background_cleanup">Удаляем фон и сглаживаем края, подождите немного, всё складывается воедино!</string>
+    <string name="generation_title_denoise_texture">Шумоподавление &amp; текстурирование</string>
+    <string name="generation_subtitle_denoise_texture">Минимизируем шум и добавляем мягкие детали, всё дело в точной доработке</string>
+    <string name="generation_title_lighting_color">Освещение &amp; цвет…</string>
+    <string name="generation_subtitle_lighting_color">Настройка освещения и тонов создаёт отполированный вид вашего результата</string>
+    <string name="generation_title_final_polish">Финальная доработка…</string>
+    <string name="generation_subtitle_final_polish">Завершаем последние штрихи, почти готово для вашего просмотра</string>
+
+    <!--  Loading  -->
+    <string name="loading_prompt_title">Финальная доработка…</string>
+    <string name="loading_prompt_description">Настраиваем последние детали — почти готово для вас.</string>
+    <string name="loading_speedup">Ускорить на 50%%?</string>
+    <string name="loading_thumbnail_title">Создаём ваш эскиз</string>
+    <string name="loading_thumbnail_description">Создаём визуалы, соответствующие настроению вашей песни</string>
+    <string name="loading_song_title">Ваша песня обретает форму</string>
+    <string name="loading_song_description">Начните сейчас и воплотите свою мелодию в жизнь.</string>
+
+    <!-- Home Screen -->
+    <string name="home_settings">Настройки</string>
+    <string name="home_tab_home">Главная</string>
+    <string name="home_tab_create_image">Студия изображений</string>
+    <string name="home_tab_create_video">Студия видео</string>
+
+    <!-- Category Section -->
+    <string name="category_more">Больше</string>
+    <string name="badge_hot">HOT</string>
+    <string name="badge_trending">Trending</string>
+
+    <!-- Feature Cards -->
+    <string name="feature_text_to_image">Текст в изображение\nГенерация</string>
+    <string name="feature_image_to_image">Изображение в изображение\nГенерация</string>
+    <string name="feature_image_to_video">Изображение в видео генерация</string>
+
+    <!-- Category Detail Screen -->
+    <string name="detail_back">Назад</string>
+    <string name="detail_error_load_items">Не удалось загрузить элементы</string>
+
+
+
+    <!--  Setting  -->
+    <string name="setting_card_pro">Вы используете Pro план</string>
+    <string name="pro_plan">Pro План</string>
+    <string name="setting_card_free">Раскройте своего внутреннего художника</string>
+    <string name="go_pro">Перейти на Pro</string>
+    <string name="privacy_policy">Политика конфиденциальности</string>
+    <string name="languages">Языки</string>
+    <string name="term_of_service">Условия использования</string>
+    <string name="cancel_subscription">Отменить подписку</string>
+
+    <!--  BottomSheet  -->
+    <string name="bottomsheet_network_error_title">Нет подключения к интернету</string>
+    <string name="bottomsheet_network_error_content">Повторите попытку или вернитесь на главную, чтобы открыть больше премиум-вариантов.</string>
+    <string name="bottomsheet_generate_fail_title">Произошла ошибка</string>
+    <string name="bottomsheet_generate_fail_content">На этот раз мы не смогли создать ваше изображение, но не беспокойтесь — обычно это быстро исправляется. Попробуйте снова через некоторое время!</string>
+    <string name="bottomsheet_request_download_title">Разрешить загрузку</string>
+    <string name="bottomsheet_request_download_content">Разрешение на загрузку требуется для экспорта, сохранения и хранения ваших изображений и видео.</string>
+    <string name="bottomsheet_result_error_title">Ваш результат в безопасности!</string>
+    <string name="bottomsheet_result_error_content">Ваш медиафайл готов, но есть проблема с подключением. Подключитесь снова, чтобы просмотреть его.</string>
+
+    <!--  Action  -->
+    <string name="try_again">Попробовать снова</string>
+    <string name="go_back">Назад</string>
+    <string name="try_another_one">Попробовать другое</string>
+    <string name="download">Скачать</string>
+    <string name="retry">Повторить</string>
+
+    <!--  Result  -->
+    <string name="result_title">Результат</string>
+    <string name="result_report">Пожаловаться</string>
+    <!--  Permission  -->
+    <string name="permission_gallery_title">Требуется разрешение</string>
+    <string name="permission_gallery_settings_message">Пожалуйста, включите доступ к фото в Настройках, чтобы использовать эту функцию.</string>
+    <string name="permission_open_settings">Открыть настройки</string>
+    <string name="permission_cancel">Отмена</string>
+    <string name="permission_need_photos_title">Предоставить разрешение на доступ к фото</string>
+    <string name="permission_need_photos_description">Пожалуйста, предоставьте разрешение на доступ к вашим фото для продолжения.</string>
+    <string name="permission_allow_accept">Разрешить доступ</string>
+    <string name="permission_reject">Отклонить</string>
+
+    <string name="fake_loading_text">Ваше фото обрабатывается...</string>
+
+    <!--  Toast  -->
+    <string name="toast_download_success">Сохранено на вашем устройстве</string>
+    <string name="toast_download_fail">Загрузка не удалась. Попробуйте снова</string>
+    <string name="load_ads_failure">Произошла ошибка. Попробуйте снова</string>
+    <string name="back_to_style">Вернуться к стилям</string>
+    <string name="pro">Pro</string>
+    <string name="top_title_home">Название приложения</string>
+    <string name="top_title_image">Студия изображений</string>
+    <string name="top_title_video">Студия видео</string>
+    <string name="back_to_home">Попробовать другое</string>
+    <string name="txt_back_to_home">Вернуться на главную</string>
+    <string name="setting">Настройка</string>
+    <string name="get_pro_now">Pro План</string>
+    <string name="you_a_pro">Вы используете Pro план</string>
+    <string name="get_pro_now_content">Обновитесь до Pro для эксклюзивных Premium функций</string>
+    <string name="you_a_pro_content">Теперь у вас есть доступ ко всем премиум функциям.</string>
+    <string name="settings">НАСТРОЙКИ</string>
+    <string name="subscription">ПОДПИСКА</string>
+    <string name="try_now">Попробовать сейчас</string>
+
+    <string name="i2i_tittle">Изображение в изображение</string>
+    <string name="i2i_sub_tittle">Преобразите любое фото в совершенно новый стиль.</string>
+    <string name="t2i_tittle">Текст в изображение</string>
+    <string name="t2i_sub_tittle">Превратите ваши слова в потрясающие визуальные эффекты за секунды.</string>
+    <string name="i2v_tittle">Изображение в видео</string>
+    <string name="i2v_sub_tittle">Оживите ваши изображения плавным движением.</string>
+
+    <!-- Rating -->
+    <string name="str_rate_rate_app_title">Вам нравится приложение?</string>
+    <string name="str_rate_rate_description">Пожалуйста, оцените нас, чтобы улучшить ваш опыт. Спасибо.</string>
+    <string name="str_rate_content_rate_1_star">Мы будем признательны за ваш отзыв</string>
+    <string name="str_rate_content_rate_2_star">Мы улучшим ваш опыт</string>
+    <string name="str_rate_content_rate_3_star">Мы стремимся сделать его еще лучше.</string>
+    <string name="str_rate_content_rate_4_star">Мы рады, что вам нравится пользоваться нашим приложением</string>
+    <string name="str_rate_content_rate_5_star">Мы очень рады слышать, что вам нравится наше приложение.</string>
+    <string name="rating_the_best_we_can_get">Лучшее, что мы можем получить :)</string>
+    <string name="str_rate_rate_us">ОЦЕНИТЬ</string>
+    <string name="str_rate_rate_on_google_play">ОЦЕНИТЬ</string>
+    <string name="str_rate_content_tag_rating">Сбои и ошибки, Впечатление, Качество, Интерфейс</string>
+    <string name="str_rate_crashes_bugs">Сбои и ошибки</string>
+    <string name="str_rate_others">Другое</string>
+    <string name="str_rate_suggestion">Предложение</string>
+    <string name="str_rate_oh_no">О нет!</string>
+    <string name="str_rate_thank_you">Спасибо!</string>
+    <string name="str_rate_love_you_so_much">Мы очень ценим вашу поддержку!</string>
+    <string name="str_rate_rating_description_default">Пожалуйста, оцените нас, чтобы улучшить ваш опыт. Спасибо.</string>
+    <string name="str_rate_rating_description_high">Мы очень рады слышать, что вам нравится наше приложение.</string>
+    <string name="str_rate_rating_description_low">Мы будем признательны за ваш отзыв</string>
+    <string name="str_rate_feedback_title">Отправьте нам отзыв!</string>
+    <string name="str_rate_feedback_description">Нашли ошибку? Есть предложение? Заполните форму ниже, и мы обязательно посмотрим!</string>
+    <string name="str_rate_feedback_content_hint">Введите ваш отзыв здесь! (мин. %1$d символов)</string>
+    <string name="str_rate_feedback_content_require">Ваш отзыв должен содержать не менее %1$d символов</string>
+    <string name="str_rate_upload_photos">Загрузить фото</string>
+    <string name="str_rate_submit">ОЦЕНИТЬ</string>
+    <string name="ratinglow_title">Отправьте нам отзыв!</string>
+    <string name="ratinglow_description">Нашли ошибку? Есть предложение? Заполните форму ниже, и мы обязательно посмотрим!</string>
+    <string name="ratinglow_placeholder">Введите ваш отзыв здесь! (мин. 6 символов)</string>
+    <string name="ratinglow_rate_bt">ОЦЕНИТЬ</string>
+    <string name="ratinglow_upload_bt">Загрузить фото</string>
+
+
+    <string name="reason_chip_1">Сбои и ошибки</string>
+    <string name="reason_chip_2">Впечатление</string>
+    <string name="reason_chip_3">Качество</string>
+    <string name="reason_chip_4">Интерфейс</string>
+
+    <!--  Report  -->
+    <string name="report_content_title">Пожаловаться на изображение/видео</string>
+    <string name="report_reason_inaccurate_result">Неточный результат</string>
+    <string name="report_reason_wrong_style">Неверный стиль</string>
+    <string name="report_reason_low_quality">Низкое качество</string>
+    <string name="report_reason_offensive_content">Оскорбительный или неприемлемый контент</string>
+    <string name="report_reason_copyright_issue">Проблема с авторскими правами или сходством</string>
+    <string name="report_reason_other">Другое</string>
+    <string name="report_content_placeholder">Введите ваш отзыв здесь! (мин. 6 символов)</string>
+    <string name="send_report">Отправить жалобу</string>
+    <string name="toast_report_sent_success">Жалоба успешно отправлена</string>
+    <string name="toast_report_send_failed">Не удалось отправить жалобу. Пожалуйста, попробуйте снова</string>
+
+    <!-- Uninstall and Reason Screens translated automatically -->
+    <string name="uninstall_title">Нам жаль, что вы уходите</string>
+    <string name="uninstall_description">Можете ли вы поделиться, что пошло не так, чтобы мы могли стать лучше?</string>
+    <string name="uninstall_description_reload_bt">Приложение не работает</string>
+    <string name="uninstall_description_access_bt">Нет доступа</string>
+    <string name="uninstall_description_try_againt_bt">Невозможно создать фото</string>
+    <string name="uninstall_title_reload_bt">Перезагрузить</string>
+    <string name="uninstall_title_access_bt">Доступ</string>
+    <string name="uninstall_title_try_again_bt">Попробовать снова</string>
+    <string name="uninstall_title_don_uninstall_bt">Пока не удалять</string>
+    <string name="uninstall_title_uninstall_bt">Все еще хочу удалить</string>
+    <string name="uninstall_bt">Удалить</string>
+    <string name="reason_screen_title">Почему вы удаляете?</string>
+    <string name="reason_music_results_not_good">Результаты фото были не очень</string>
+    <string name="reason_generation_not_as_expected">Приложение генерирует не так, как я хотел</string>
+    <string name="reason_generation_too_slow">Слишком медленно или занимает много времени</string>
+    <string name="reason_too_many_ads">Слишком много рекламы</string>
+    <string name="reason_hard_to_use">Сложно использовать / запутанно</string>
+    <string name="reason_not_enough_free_features">Недостаточно бесплатных функций</string>
+    <string name="reason_found_better_app">Нашел приложение лучше</string>
+    <string name="reason_other">Другие причины</string>
+    <string name="thank_u_title">Вы отличный партнер</string>
+    <string name="thank_u_description">Ваши отзывы помогают нам делать приложение еще лучше</string>
+    <string name="dialog_cancel">Отмена</string>
+    <string name="shortcut_uninstall">Удалить</string>
+    <string name="shortcut_create_image">Создать изображение</string>
+
+    <!-- Question Screens translated automatically -->
+    <string name="question_title">Какой стиль подходит вашему видению?</string>
+    <string name="question_1">Стиль Glow Up</string>
+    <string name="question_2">Сменить причёску</string>
+    <string name="question_3">Будущий малыш</string>
+    <string name="question_4">Сменить наряд</string>
+    <string name="prepare_title">Персонализация вашей ИИ студии…</string>
+    <string name="prepare_sub_title">Создание вашей персонализированной творческой среды.</string>
+    <string name="uninstall_library_access_granted">Доступ к библиотеке уже предоставлен</string>
+    <!-- Welcome Header -->
+    <string name="welcome_header_create">Создать</string>
+    <string name="welcome_header_magic">Магия с ИИ</string>
+</resources>

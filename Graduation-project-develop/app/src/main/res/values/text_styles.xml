@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Roboto Regular -->
+    <style name="TextSize8Regular">
+        <item name="android:textSize">8sp</item>
+        <item name="fontFamily">@font/roboto</item>
+    </style>
+    <style name="TextSize10Regular">
+        <item name="android:textSize">10sp</item>
+        <item name="fontFamily">@font/roboto</item>
+    </style>
+    <style name="TextSize12Regular">
+        <item name="android:textSize">12sp</item>
+        <item name="fontFamily">@font/roboto</item>
+    </style>
+    <style name="TextSize14Regular">
+        <item name="android:textSize">14sp</item>
+        <item name="fontFamily">@font/roboto</item>
+    </style>
+    <style name="TextSize16Regular">
+        <item name="android:textSize">16sp</item>
+        <item name="fontFamily">@font/roboto</item>
+    </style>
+    <style name="TextSize18Regular">
+        <item name="android:textSize">18sp</item>
+        <item name="fontFamily">@font/roboto</item>
+    </style>
+    <style name="TextSize20Regular">
+        <item name="android:textSize">20sp</item>
+        <item name="fontFamily">@font/roboto</item>
+    </style>
+    <style name="TextSize22Regular">
+        <item name="android:textSize">22sp</item>
+        <item name="fontFamily">@font/roboto</item>
+    </style>
+    <style name="TextSize24Regular">
+        <item name="android:textSize">24sp</item>
+        <item name="fontFamily">@font/roboto</item>
+    </style>
+
+    <!-- Roboto Medium -->
+    <style name="TextSize8Medium">
+        <item name="android:textSize">8sp</item>
+        <item name="fontFamily">@font/roboto_medium</item>
+    </style>
+    <style name="TextSize10Medium">
+        <item name="android:textSize">10sp</item>
+        <item name="fontFamily">@font/roboto_medium</item>
+    </style>
+    <style name="TextSize12Medium">
+        <item name="android:textSize">12sp</item>
+        <item name="fontFamily">@font/roboto_medium</item>
+    </style>
+    <style name="TextSize14Medium">
+        <item name="android:textSize">14sp</item>
+        <item name="fontFamily">@font/roboto_medium</item>
+    </style>
+    <style name="TextSize16Medium">
+        <item name="android:textSize">16sp</item>
+        <item name="fontFamily">@font/roboto_medium</item>
+    </style>
+    <style name="TextSize18Medium">
+        <item name="android:textSize">18sp</item>
+        <item name="fontFamily">@font/roboto_medium</item>
+    </style>
+    <style name="TextSize20Medium">
+        <item name="android:textSize">20sp</item>
+        <item name="fontFamily">@font/roboto_medium</item>
+    </style>
+    <style name="TextSize22Medium">
+        <item name="android:textSize">22sp</item>
+        <item name="fontFamily">@font/roboto_medium</item>
+    </style>
+    <style name="TextSize24Medium">
+        <item name="android:textSize">24sp</item>
+        <item name="fontFamily">@font/roboto_medium</item>
+    </style>
+
+    <!-- Roboto Bold -->
+    <style name="TextSize8Bold">
+        <item name="android:textSize">8sp</item>
+        <item name="fontFamily">@font/roboto_bold</item>
+    </style>
+    <style name="TextSize10Bold">
+        <item name="android:textSize">10sp</item>
+        <item name="fontFamily">@font/roboto_bold</item>
+    </style>
+    <style name="TextSize12Bold">
+        <item name="android:textSize">12sp</item>
+        <item name="fontFamily">@font/roboto_bold</item>
+    </style>
+    <style name="TextSize14Bold">
+        <item name="android:textSize">14sp</item>
+        <item name="fontFamily">@font/roboto_bold</item>
+    </style>
+    <style name="TextSize16Bold">
+        <item name="android:textSize">16sp</item>
+        <item name="fontFamily">@font/roboto_bold</item>
+    </style>
+    <style name="TextSize18Bold">
+        <item name="android:textSize">18sp</item>
+        <item name="fontFamily">@font/roboto_bold</item>
+    </style>
+    <style name="TextSize20Bold">
+        <item name="android:textSize">20sp</item>
+        <item name="fontFamily">@font/roboto_bold</item>
+    </style>
+    <style name="TextSize22Bold">
+        <item name="android:textSize">22sp</item>
+        <item name="fontFamily">@font/roboto_bold</item>
+    </style>
+    <style name="TextSize24Bold">
+        <item name="android:textSize">24sp</item>
+        <item name="fontFamily">@font/roboto_bold</item>
+    </style>
+
+</resources>
